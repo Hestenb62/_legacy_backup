@@ -100,9 +100,13 @@
     }
 
     .assessment-form-input:focus {
-        outline: none;
+        outline: 2px solid transparent;
         box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-primary) 30%, transparent);
         border-color: var(--color-primary);
+    }
+    .assessment-form-input:focus-visible {
+        outline: 2px solid var(--color-primary);
+        outline-offset: 2px;
     }
 
     .assessment-form-select-half {
@@ -172,7 +176,11 @@
     }
 
     .assessment-form-submit-btn:focus {
-        outline: none;
+        outline: 2px solid transparent;
         box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-accent) 40%, transparent);
+    }
+    .assessment-form-submit-btn:focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 2px;
     }
 }

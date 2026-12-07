@@ -549,7 +549,7 @@
                     <i class="fas fa-hdd" style="color: #c084fc;"></i>
                     <span>Storage: <strong id="health-storage-stat">Ready</strong></span>
                 </div>
-                <div class="off-health-chip" id="health-ping-chip" onclick="testConnection()" style="cursor: pointer;" title="Click to test ping latency">
+                <div class="off-health-chip" id="health-ping-chip" role="button" tabindex="0" aria-label="Test ping latency" onclick="testConnection()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();testConnection();}" style="cursor: pointer;" title="Click to test ping latency">
                     <i class="fas fa-satellite-dish" style="color: #fbbf24;"></i>
                     <span>Ping: <strong id="health-ping-stat">Test Ping</strong></span>
                 </div>

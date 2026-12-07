@@ -279,11 +279,17 @@ include ABSPATH . 'src/header.php';
                                              loading="lazy" 
                                              onerror="this.src='https://placehold.co/100x150/1e293b/ffffff?text=Book';">
                                         <div>
-                                            <a href="<?= $hasOnlineReader ? htmlspecialchars($readLink) : 'javascript:void(0)' ?>" 
-                                               class="table-book-title-text"
-                                               <?php if (!$hasOnlineReader): ?> onclick="openCatalogModalById('<?= htmlspecialchars($bookId) ?>')" <?php endif; ?>>
-                                                <?= htmlspecialchars($bookTitle) ?>
-                                            </a>
+                                            <?php if ($hasOnlineReader): ?>
+                                                <a href="<?= htmlspecialchars($readLink) ?>" class="table-book-title-text">
+                                                    <?= htmlspecialchars($bookTitle) ?>
+                                                </a>
+                                            <?php else: ?>
+                                                <button type="button" class="table-book-title-text"
+                                                        onclick="openCatalogModalById('<?= htmlspecialchars($bookId) ?>')"
+                                                        style="background: none; border: none; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit;">
+                                                    <?= htmlspecialchars($bookTitle) ?>
+                                                </button>
+                                            <?php endif; ?>
                                             <?php if (!empty($book['isbn'])): ?>
                                                 <div style="font-size: 0.75rem; color: var(--color-text-muted); font-family: monospace;">
                                                     ISBN: <?= htmlspecialchars($book['isbn']) ?>

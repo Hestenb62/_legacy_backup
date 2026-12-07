@@ -44,8 +44,7 @@
 
     // Safely inject into the global questionBank (defined in p-12.js)
     if (typeof questionBank !== 'undefined' && Array.isArray(questionBank)) {
-        console.log("Hesten's Learning: Injecting AP Content...");
-        questionBank.push(...apContent);
+                questionBank.push(...apContent);
     } else {
         console.warn("Hesten's Learning: questionBank not found. AP content initialized standalone.");
         window.questionBank = apContent;

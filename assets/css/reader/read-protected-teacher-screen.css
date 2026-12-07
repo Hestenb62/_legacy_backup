@@ -94,7 +94,7 @@
     border: 1.5px solid var(--reader-border, rgba(0, 0, 0, 0.12));
     font-size: 1.15rem;
     letter-spacing: 0.15em;
-    outline: none;
+    outline: 2px solid transparent;
     text-align: center;
     background-color: var(--reader-bg, #f8fafc);
     color: var(--reader-text, #0f172a);
@@ -105,6 +105,11 @@
 .teacher-pin-input:focus {
     border-color: var(--color-primary, #4f46e5);
     box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15);
+}
+
+.teacher-pin-input:focus-visible {
+    outline: 2px solid var(--color-primary, #4f46e5);
+    outline-offset: 2px;
 }
 
 .teacher-submit-btn {

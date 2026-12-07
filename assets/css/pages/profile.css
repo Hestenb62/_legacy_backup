@@ -205,13 +205,18 @@ body.dark .profile-card {
     color: var(--lib-text-main);
     font-family: inherit;
     font-size: 1rem;
-    outline: none;
+    outline: 2px solid transparent;
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .profile-input:focus {
     border-color: var(--lib-primary);
     box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+.profile-input:focus-visible {
+    outline: 2px solid var(--lib-primary);
+    outline-offset: 2px;
 }
 
 .profile-btn-primary {

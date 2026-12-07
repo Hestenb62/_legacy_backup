@@ -133,8 +133,12 @@
   }
 
   .path-mobile-select:focus {
-    outline: none;
+    outline: 2px solid transparent;
     box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-primary) 30%, transparent);
+  }
+  .path-mobile-select:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
   }
 
   .select-chevron {
@@ -172,9 +176,13 @@
   }
 
   .path-search-input:focus {
-    outline: none;
+    outline: 2px solid transparent;
     border-color: var(--color-primary);
     box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-primary) 25%, transparent);
+  }
+  .path-search-input:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
   }
 
   .path-search-group .search-icon {

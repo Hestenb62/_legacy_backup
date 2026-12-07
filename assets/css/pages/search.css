@@ -65,9 +65,14 @@
   }
 
   .search-page-input:focus {
-    outline: none;
+    outline: 2px solid transparent;
     border-color: var(--color-primary);
     box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary) 20%, transparent);
+  }
+
+  .search-page-input:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
   }
 
   .search-page-btn {

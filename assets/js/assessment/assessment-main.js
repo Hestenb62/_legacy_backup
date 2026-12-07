@@ -762,8 +762,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // === TRIGGER START MENU OR LANDING MODE ===
-  console.log("Loading start menu for grade:", gradeName);
-  
+    
   // Hide quiz container/header initially
   if (quizHeader) quizHeader.classList.add("hidden");
   if (quizContainer) quizContainer.classList.add("hidden");
@@ -2281,8 +2280,7 @@ function filterQuestions(subject) {
   currentSubjectFilter = subject;
   const gradeName = document.getElementById("force-grade").value;
 
-  console.log("Filtering questions for:", gradeName, "Subject:", subject);
-
+  
   updateSidebarFilterUI(subject);
 
   if (typeof loadQuestions === "function") {

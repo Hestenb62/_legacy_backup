@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hestens-learning-v25';
+const CACHE_NAME = 'hestens-learning-v26';
 const ASSETS_TO_CACHE = [
 
   // Main Directory Pages & Manifest
@@ -11,8 +11,6 @@ const ASSETS_TO_CACHE = [
   '/assessment/diagnostic.php',
   '/library/index.php',
   '/student/index.php',
-  '/student/skill-tree.php',
-  '/student/interactive-labs.php',
   '/research/index.php',
   '/research/DLDR/index.php',
   '/research/DSMS/index.php',
@@ -163,7 +161,7 @@ self.addEventListener('fetch', (event) => {
         .catch(() => {
           return caches.match(event.request).then((response) => {
             if (response) return response;
-            return caches.match('/offline.php');
+            return caches.match('/pages/offline.php');
           });
         })
     );
