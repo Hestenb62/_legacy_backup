@@ -184,6 +184,9 @@
 <!-- Sensory Breathe & Reset Modal -->
 <?php include __DIR__.'/partials/sensory-chamber-modal.php'; ?>
 
+<!-- Persistent Lower-Right Site Notice Popup -->
+<?php include __DIR__.'/partials/site-notice-popup.php'; ?>
+
 <!-- Footer Scripts -->
 <script
     src="<?= function_exists('assetVersion') ? assetVersion('/assets/js/core/global-error-handler.js') : '/assets/js/core/global-error-handler.js' ?>"></script>
