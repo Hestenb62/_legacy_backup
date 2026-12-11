@@ -683,9 +683,6 @@ if (! defined('HL_SITE_VERSION_SUMMARY')) {
                                         <a href="/pages/manipulatives.php" class="nav-mega-footer-link">
                                             <i class="fas fa-cubes-stacked"></i> Manipulatives Lab
                                         </a>
-                                        <a href="/student/interactive-labs.php" class="nav-mega-footer-link">
-                                            <i class="fas fa-flask"></i> Interactive Labs
-                                        </a>
                                         <a href="/research/" class="nav-mega-footer-link">
                                             <i class="fas fa-microscope"></i> Research Papers
                                         </a>

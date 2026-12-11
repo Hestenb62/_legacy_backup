@@ -739,8 +739,8 @@
                         <span><i class="fas fa-cube mr-2" style="color: #60a5fa;"></i> Level A (Grade 1 Foundations)</span>
                         <i class="fas fa-chevron-right chevron"></i>
                     </a>
-                    <a href="/student/interactive-labs.php" class="off-book-item">
-                        <span><i class="fas fa-flask mr-2" style="color: #ec4899;"></i> Interactive STEM Labs</span>
+                    <a href="/pages/manipulatives.php" class="off-book-item">
+                        <span><i class="fas fa-flask mr-2" style="color: #ec4899;"></i> Interactive Manipulatives Lab</span>
                         <i class="fas fa-chevron-right chevron"></i>
                     </a>
                     <a href="/updates/" class="off-book-item">

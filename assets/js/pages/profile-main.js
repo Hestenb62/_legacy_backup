@@ -74,6 +74,8 @@ document.addEventListener("DOMContentLoaded", () => {
         currentProfile.firstName = firstNameInput.value.trim();
         try {
             localStorage.setItem(profileKey, JSON.stringify(currentProfile));
+            window.dispatchEvent(new CustomEvent('hl:profile-updated', { detail: currentProfile }));
+            window.dispatchEvent(new CustomEvent('hl:data-sync', { detail: { key: profileKey } }));
             saveMsg.classList.remove('hidden');
             setTimeout(() => saveMsg.classList.add('hidden'), 3000);
         } catch (err) {

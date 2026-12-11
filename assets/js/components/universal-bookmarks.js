@@ -63,6 +63,7 @@
             // Sync book items to legacy key for backwards compatibility
             const bookIds = items.filter(it => it.type === 'book').map(it => it.id);
             localStorage.setItem(LEGACY_LIB_KEY, JSON.stringify(bookIds));
+            window.dispatchEvent(new CustomEvent('hl:data-sync', { detail: { key: STORAGE_KEY } }));
         } catch (e) {
             console.warn('[UniversalBookmarks] Storage write error:', e);
         }

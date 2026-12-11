@@ -17,8 +17,8 @@
                 </div>
             </div>
             <div class="quest-header-actions">
-                <a href="/student/skill-tree.php" class="quest-chip-btn" style="text-decoration: none;">
-                    <i class="fas fa-sitemap" aria-hidden="true"></i> <span>Open Skill Tree</span>
+                <a href="/pages/skills.php" class="quest-chip-btn" style="text-decoration: none;">
+                    <i class="fas fa-sitemap" aria-hidden="true"></i> <span>Open Skills &amp; Badges</span>
                 </a>
                 <button id="quest-modal-close" class="quest-close-btn" aria-label="Close Quests &amp; Achievements (Esc)">
                     <i class="fas fa-times" aria-hidden="true"></i>
@@ -130,8 +130,8 @@
             <span style="font-size: 0.8rem; color: var(--color-text-muted);">
                 <i class="fas fa-info-circle"></i> Complete quests daily to earn XP and level up your scholar rank!
             </span>
-            <a href="/student/skill-tree.php" class="quest-action-btn primary" style="text-decoration: none;">
-                <i class="fas fa-sitemap"></i> <span>View Visual Skill Tree</span>
+            <a href="/pages/skills.php" class="quest-action-btn primary" style="text-decoration: none;">
+                <i class="fas fa-sitemap"></i> <span>View Skills &amp; Badges</span>
             </a>
         </div>
     </div>

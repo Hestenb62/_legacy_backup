@@ -362,6 +362,7 @@ function initTextToSpeech(bookContent) {
                 }
             }
             localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(list));
+            window.dispatchEvent(new CustomEvent('hl:data-sync', { detail: { key: BOOKMARKS_KEY } }));
             updateBookmarkIcon();
 
             // Trigger Google Drive sync if connected

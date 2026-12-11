@@ -930,7 +930,7 @@
               <div class="pacing-col-unit">
                 <span class="pacing-unit-title">
                   ${isSynthesis ? `<i class="fas fa-clipboard-check text-emerald-600" style="margin-right: 0.35rem;"></i>` : ''}
-                  <a href="javascript:void(0)" onclick="window.openWaveWeekPlaybook(${item.fiscalWeek}, '${escapeHtml(activePacingGrade)}')" class="pacing-title-link" title="Open Week ${item.waveWeek} Playbook &amp; Blueprint">${escapeHtml(item.title)}</a>
+                  <button type="button" onclick="window.openWaveWeekPlaybook(${item.fiscalWeek}, '${escapeHtml(activePacingGrade)}')" class="pacing-title-link" title="Open Week ${item.waveWeek} Playbook &amp; Blueprint" style="background: none; border: none; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit;">${escapeHtml(item.title)}</button>
                 </span>
                 <span class="pacing-unit-desc">${escapeHtml(item.desc)}</span>
                 <div style="margin-top: 0.35rem; display: flex; flex-wrap: wrap; gap: 0.35rem;">

@@ -713,6 +713,7 @@
           };
         });
         localStorage.setItem('hesten_standards_mastery', JSON.stringify(existing));
+        window.dispatchEvent(new CustomEvent('hl:data-sync', { detail: { key: 'hesten_standards_mastery' } }));
       } catch (e) {}
     }
   }

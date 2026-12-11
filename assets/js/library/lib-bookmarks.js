@@ -69,6 +69,7 @@
 
         try {
             localStorage.setItem('hesten_library_bookmarks', JSON.stringify(bookmarkList));
+            window.dispatchEvent(new CustomEvent('hl:data-sync', { detail: { key: 'hesten_library_bookmarks' } }));
         } catch (err) {}
 
         syncBookmarkIcons();

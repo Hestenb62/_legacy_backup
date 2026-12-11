@@ -188,6 +188,8 @@
     function saveProfile() {
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(userProfile));
+            window.dispatchEvent(new CustomEvent('hl:profile-updated', { detail: userProfile }));
+            window.dispatchEvent(new CustomEvent('hl:data-sync', { detail: { key: STORAGE_KEY } }));
         } catch (e) {
             console.warn('Profile save failed:', e);
         }

@@ -207,7 +207,7 @@ include ABSPATH . '../src/header.php';
                 <section class="profile-card animate-reveal" style="animation-delay: 0.18s; margin-top: 1.5rem;">
                     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
                         <h2 class="profile-card-title" style="margin: 0;"><i class="fas fa-trophy" style="color: #f59e0b;"></i> Quest Trophy Showcase</h2>
-                        <a href="/student/skill-tree.php" style="font-size: 0.8rem; font-weight: 700; color: var(--color-primary); text-decoration: none;">Skill Tree &rarr;</a>
+                        <a href="/pages/skills.php" style="font-size: 0.8rem; font-weight: 700; color: var(--color-primary); text-decoration: none;">Skills &amp; Badges &rarr;</a>
                     </div>
                     <div class="trophy-showcase-grid" id="trophy-showcase-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.75rem; margin-top: 0.75rem;">
                         <!-- Populated by JS -->
