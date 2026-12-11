@@ -1,0 +1,2124 @@
+{
+  "module": "e-ela-m3b",
+  "course": "Grade 3 English Language Arts",
+  "grade": "3rd Grade",
+  "level": "e",
+  "title": "Module 3B: Wolves in Fact and Fiction",
+  "description": "Comparing traditional folktales such as Lon Po Po with scientific wildlife photography and research in Face to Face with Wolves.",
+  "topics": [
+    {
+      "letter": "B",
+      "title": "Unit 2: Wolves in Fact: Informational Wildlife Research",
+      "unitNumber": 2,
+      "lessons": [
+        {
+          "id": "e-ela-m3b-u2-l2",
+          "code": "E.ELA.M3B.U2.L2",
+          "title": "Lesson 2: Determine the meaning of unknown words in informational text. (ri.3.4)",
+          "lessonNumber": 2,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l2"
+        },
+        {
+          "id": "e-ela-m3b-u2-l3",
+          "code": "E.ELA.M3B.U2.L3",
+          "title": "Lesson 3: Ask questions to deepen my understanding of informational text. (ri.3.1)",
+          "lessonNumber": 3,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l3"
+        },
+        {
+          "id": "e-ela-m3b-u2-l4",
+          "code": "E.ELA.M3B.U2.L4",
+          "title": "Lesson 4: Answer questions using specific details from informational text. (ri.3.1)",
+          "lessonNumber": 4,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l4"
+        },
+        {
+          "id": "e-ela-m3b-u2-l5",
+          "code": "E.ELA.M3B.U2.L5",
+          "title": "Lesson 5: Answer questions using specific details from informational text. (ri.3.1)",
+          "lessonNumber": 5,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l5"
+        },
+        {
+          "id": "e-ela-m3b-u2-l6",
+          "code": "E.ELA.M3B.U2.L6",
+          "title": "Lesson 6: Ask questions to deepen my understanding of informational text. (ri.3.1)",
+          "lessonNumber": 6,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l6"
+        },
+        {
+          "id": "e-ela-m3b-u2-l7",
+          "code": "E.ELA.M3B.U2.L7",
+          "title": "Lesson 7: Answer questions using specific details from informational text. (ri.3.1)",
+          "lessonNumber": 7,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l7"
+        },
+        {
+          "id": "e-ela-m3b-u2-l8",
+          "code": "E.ELA.M3B.U2.L8",
+          "title": "Unit 2: Wolves in Fact: Informational Wildlife Research \u2014 Lesson 8",
+          "lessonNumber": 8,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l8"
+        },
+        {
+          "id": "e-ela-m3b-u2-l9",
+          "code": "E.ELA.M3B.U2.L9",
+          "title": "Lesson 9: Ask questions to deepen my understanding of informational text. (ri.3.1)",
+          "lessonNumber": 9,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l9"
+        },
+        {
+          "id": "e-ela-m3b-u2-l10",
+          "code": "E.ELA.M3B.U2.L10",
+          "title": "Lesson 10: Answer questions using specific details from informational text. (ri.3.1)",
+          "lessonNumber": 10,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l10"
+        },
+        {
+          "id": "e-ela-m3b-u2-l11",
+          "code": "E.ELA.M3B.U2.L11",
+          "title": "Unit 2: Wolves in Fact: Informational Wildlife Research \u2014 Lesson 11",
+          "lessonNumber": 11,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l11"
+        },
+        {
+          "id": "e-ela-m3b-u2-l12",
+          "code": "E.ELA.M3B.U2.L12",
+          "title": "Lesson 12: Determine the main idea of an informational text. (ri.3.2)",
+          "lessonNumber": 12,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u2-l12"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Unit 3: Writing a Realistic Wolf Narrative",
+      "unitNumber": 3,
+      "lessons": [
+        {
+          "id": "e-ela-m3b-u3-l1",
+          "code": "E.ELA.M3B.U3.L1",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 1",
+          "lessonNumber": 1,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l1"
+        },
+        {
+          "id": "e-ela-m3b-u3-l2",
+          "code": "E.ELA.M3B.U3.L2",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 2",
+          "lessonNumber": 2,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l2"
+        },
+        {
+          "id": "e-ela-m3b-u3-l3",
+          "code": "E.ELA.M3B.U3.L3",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 3",
+          "lessonNumber": 3,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l3"
+        },
+        {
+          "id": "e-ela-m3b-u3-l4",
+          "code": "E.ELA.M3B.U3.L4",
+          "title": "Lesson 4: Describe how parts of a story build on one another. (rl.3.5)",
+          "lessonNumber": 4,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l4"
+        },
+        {
+          "id": "e-ela-m3b-u3-l5",
+          "code": "E.ELA.M3B.U3.L5",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 5",
+          "lessonNumber": 5,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l5"
+        },
+        {
+          "id": "e-ela-m3b-u3-l7",
+          "code": "E.ELA.M3B.U3.L7",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 7",
+          "lessonNumber": 7,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l7"
+        },
+        {
+          "id": "e-ela-m3b-u3-l9",
+          "code": "E.ELA.M3B.U3.L9",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 9",
+          "lessonNumber": 9,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l9"
+        },
+        {
+          "id": "e-ela-m3b-u3-l10",
+          "code": "E.ELA.M3B.U3.L10",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 10",
+          "lessonNumber": 10,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l10"
+        },
+        {
+          "id": "e-ela-m3b-u3-l11",
+          "code": "E.ELA.M3B.U3.L11",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 11",
+          "lessonNumber": 11,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l11"
+        },
+        {
+          "id": "e-ela-m3b-u3-l12",
+          "code": "E.ELA.M3B.U3.L12",
+          "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 12",
+          "lessonNumber": 12,
+          "url": "/levels/e.php?lesson=e-ela-m3b-u3-l12"
+        }
+      ]
+    }
+  ],
+  "lessons": {
+    "e-ela-m3b-u2-l2": {
+      "id": "e-ela-m3b-u2-l2",
+      "code": "E.ELA.M3B.U2.L2",
+      "lessonNumber": 2,
+      "unitNumber": 2,
+      "title": "Lesson 2: Determine the meaning of unknown words in informational text. (ri.3.4)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.4",
+        "RI.3.1",
+        "RI.3.6"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 2 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can determine the meaning of unknown words in informational text. (RI.3.4)",
+          "I can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.",
+          "B. Unpacking Learning Targets (3 minutes) Focus students\u2019 attention on the posted learning targets and ask them to chorally read each one aloud: \u201cI can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d \u201cI can identify the author\u2019s point of view about wolves.\u201d Underline key terms from the targets that students may be unfamiliar with: facts, details, discussions, and point of view. Ask students to discuss with their partners what they think each target means. After 1 or 2 minutes, invite a few partnerships to share their thinking with the whole class. Clarify any misconceptions students may have about key terms or the targets. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 2 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1. Remind students that they are discussing questions about the text and using this sheet to record their thinking. Cold call a student to read the focus question at the top of the text-dependent questions: \u201cWhat is the author\u2019s point of view on wolves?",
+            "problem": "1. Remind students that they are discussing questions about the text and using this sheet to record their thinking. Cold call a student to read the focus question at the top of the text-dependent questions: \u201cWhat is the author\u2019s point of view on wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Who Is the Wolf in Fact?",
+            "problem": "Who Is the Wolf in Fact?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can determine the meaning of unknown words in informational text. (RI.3.4)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can determine the meaning of unknown words in informational text. (RI.3.4)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l3": {
+      "id": "e-ela-m3b-u2-l3",
+      "code": "E.ELA.M3B.U2.L3",
+      "lessonNumber": 3,
+      "unitNumber": 2,
+      "title": "Lesson 3: Ask questions to deepen my understanding of informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 3 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can ask questions to deepen my understanding of informational text. (RI.3.1)",
+          "I can determine the gist of the section \u201cMeet the Wolf.\u201d",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning targets and ask them to read aloud with you: \u201cI can determine the gist of the section \u2018Meet the Wolf.\u2019\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can ask questions to help me better understand a section from Face to Face with Wolves.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d Ask students to Think-Pair-Share: \u201cWhat words do you think are most important in today\u2019s learning target? What will we be focusing on as we read, think, write, and talk?\u201d Validate student responses and explain that today they will be reading a new section of Face to Face with Wolves, \u201cMeet the Wolf.\u201d Tell students that in this lesson they will read for gist, learn how to ask questions to help them understand a text, and take a closer look at important vocabulary words from the new section. Explain that in Lesson 4, students will reread \u201cMeet the Wolf\u201d more closely and write a short paragraph responding to what they have read. Tell students that they will use this same process throughout the rest of this unit to read this text and research wolves. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "20 minutes",
+        "species",
+        "common",
+        "climates",
+        "alpha pair",
+        "attitudes",
+        "boundaries",
+        "social",
+        "A. Share",
+        "5 minutes"
+      ],
+      "problemSet": {
+        "title": "Lesson 3 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "4. Students also focus on vocabulary from \u201cMeet the Wolf.\u201d. You may choose to include additional words from the section during this part of the lesson. Certain words (territory/territorial, social, communicate) are not touched on in this lesson as they are discussed in depth during the close read in Lesson 4. The end goal of Lessons 3 and 4 is for students to be able to answer the focus question posed during Work Time A, \u201cWhat does the author mean when he says \u2018wolves are social animals\u2019?",
+            "problem": "4. Students also focus on vocabulary from \u201cMeet the Wolf.\u201d. You may choose to include additional words from the section during this part of the lesson. Certain words (territory/territorial, social, communicate) are not touched on in this lesson as they are discussed in depth during the close read in Lesson 4. The end goal of Lessons 3 and 4 is for students to be able to answer the focus question posed during Work Time A, \u201cWhat does the author mean when he says \u2018wolves are social animals\u2019?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the gist of the section \u201cMeet the Wolf\u201d?",
+            "problem": "What is the gist of the section \u201cMeet the Wolf\u201d?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Which wolves live together in a pack? What do you think territory means? What words in the text make you think so? When might a new pack be formed?",
+            "problem": "Which wolves live together in a pack? What do you think territory means? What words in the text make you think so? When might a new pack be formed?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What information does the map on page 11 show? Why might the author have included this map?",
+            "problem": "What information does the map on page 11 show? Why might the author have included this map?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Which wolves live together in a pack? What do you think territory means? What words in the text make you think so? When might a new pack be formed? What information does the map on page 11 show? Why might the author have included this map?",
+            "problem": "Which wolves live together in a pack? What do you think territory means? What words in the text make you think so? When might a new pack be formed? What information does the map on page 11 show? Why might the author have included this map?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l4": {
+      "id": "e-ela-m3b-u2-l4",
+      "code": "E.ELA.M3B.U2.L4",
+      "lessonNumber": 4,
+      "unitNumber": 2,
+      "title": "Lesson 4: Answer questions using specific details from informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 4 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can answer questions using specific details from informational text. (RI.3.1)",
+          "I can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.",
+          "A. Engaging the Reader and Unpacking Learning Targets (5 minutes) Ask students to take out the fluency self-assessments they completed for homework. Explain (or review) Back-to-Back, Face-to-Face protocol. Then, ask students to quickly find a partner. Invite students to turn back-to-back and review their self-assessments to identify the criteria they are focused on practicing. After 30 seconds, ask students to turn face-to-face to share their thinking with their partners. After 2 minutes, invite a few students to share out their fluency goals and explain why they chose the goal. Answers will vary, but listen for students to name specific criteria from the fluency self-assessment and explain specifically why they chose to focus on that criteria after rereading \u201cMeet the Wolf\u201d aloud for homework. Focus students\u2019 attention on the learning targets and ask them to chorally read each one aloud: \u201cI can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d \u201cI can plan an informative paragraph about wolves using details from Face to Face with Wolves.\u201d Using the Back-to-Back, Face-to-Face protocol, invite students to share with a partner what each target means in their own words. After each round of Back-to-Back and Face-to-Face, refocus students\u2019 attention whole class and cold call one or two partnerships to share their responses. Continue this process of Back-to-Back, Face-to-Face, and discussing whole class for each target. Clarify any misconceptions students may have about key terms or the targets as necessary. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 4 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l5": {
+      "id": "e-ela-m3b-u2-l5",
+      "code": "E.ELA.M3B.U2.L5",
+      "lessonNumber": 5,
+      "unitNumber": 2,
+      "title": "Lesson 5: Answer questions using specific details from informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.2",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 5 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can answer questions using specific details from informational text. (RI.3.1)",
+          "I can determine the gist of the section \u201cLife in the Pack.\u201d",
+          "B. Unpacking Learning Targets (2 minutes) Direct students\u2019 attention to today\u2019s learning targets and ask them to follow along silently as you read them aloud: \u201cI can determine the gist of the section \u2018Life in the Pack.\u2019\u201d \u201cI can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d Tell them that today they are going to \u201cshow what they know\u201d about reading closely. They will read another section from Face to Face with Wolves and answer questions about what they read. Redirect students\u2019 attention to the posted Close Readers Do These Things anchor chart. Ask: \u201cWhat have we been learning about how to read closely?\u201d \u201cWhat specifically have we been learning about how to read informational text to build expertise on a topic?\u201d Ask for volunteers to share out, listening for students to offer comments similar to the learning targets. Probe as needed, emphasizing the importance of rereading, determining the gist, identifying specific facts and details in the text to support answers, and looking back in the text to determine the meaning of unfamiliar words. Tell students that these are exactly the skills that they will get to demonstrate on their mid-unit assessments. Discussing and clarifying the language of learning targets helps build academic vocabulary.",
+          "B. A Closer Look at Words: \u201cLife in the Pack\u201d (10 minutes) Congratulate students on completing the mid-unit assessment. Redirect students\u2019 attention to the learning targets and focus students on the last target: \u201cI can find meanings of unfamiliar words to help me better understand Face to Face with Wolves. Ask: What strategies can you use to determine the meaning of words and phrases you may not know?\u201d Allow students 1 minute to discuss ideas with a neighbor. Cold call pairs to share out. Answers will vary, but listen for students to mention strategies they have used in previous modules to determine the meaning of unfamiliar terms. Remind students that they can determine the meaning of these words by looking at clues in the story around the word. Distribute \u201cLife in the Pack\u201d Vocabulary note-catchers, Part 1. Read the last sentence of the first paragraph on page 9 aloud: \u201cWolf pups weigh one pound at birth and are blind, deaf, and completely dependent on their mother.\u201d"
+        ]
+      },
+      "vocabulary": [
+        "8 minutes",
+        "Unpacking Learning Targets",
+        "2 minutes",
+        "35 minutes",
+        "10 minutes",
+        "5 minutes",
+        "In this lesson",
+        "deaf",
+        "rendezvous site",
+        "play"
+      ],
+      "problemSet": {
+        "title": "Lesson 5 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What does this word mean?",
+            "problem": "What does this word mean?",
+            "solution": "What clues helped you determine the meaning?",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What clues helped you determine the meaning?",
+            "problem": "What clues helped you determine the meaning?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What does this tell you about wolves?",
+            "problem": "What does this tell you about wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the gist of this section of Face to Face with Wolves?",
+            "problem": "What is the gist of this section of Face to Face with Wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Which line from the text gives an example of how the wolf pack is like a human family?",
+            "problem": "Which line from the text gives an example of how the wolf pack is like a human family?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l6": {
+      "id": "e-ela-m3b-u2-l6",
+      "code": "E.ELA.M3B.U2.L6",
+      "lessonNumber": 6,
+      "unitNumber": 2,
+      "title": "Lesson 6: Ask questions to deepen my understanding of informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.2",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 6 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can ask questions to deepen my understanding of informational text. (RI.3.1)",
+          "I can identify the main idea and supporting details of the section \u201cLife in the Pack.\u201d",
+          "A. Engaging the Reader and Unpacking Learning Targets (7 minutes) Ask students to take out the Vocabulary cards they completed for homework. Review Milling to Music if necessary. Tell students to quickly mill to find a partner they have not worked with recently. Once students are partnered, ask them to share one word they added to their Vocabulary cards with one another. After 1 or 2 minutes, invite a few students to share their ideas whole group. Tell students to quickly mill to find a new partner. Once students are partnered, ask them to share another word they added to their Vocabulary cards with one another. When students have finished sharing, ask them to return to their seats. Distribute a single-hole punch to each student. Ask students to punch holes in their new index cards and add them to their metal rings. Focus students on the learning targets and ask them to read aloud with you: \u201cI can identify the main idea and supporting details of the section \u2018Life in the Pack.\u2019\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can ask questions to help me better understand a section from Face to Face with Wolves.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d Ask students to Think-Pair-Share: \u201cWhat types of strategies have we used to meet these learning targets?\u201d Listen for students to explain reading a text paragraph by paragraph when determining the gist, asking questions about sections they do not understand and recording these questions on an anchor chart, and using context clues to help them determine the meaning of words. Explain to students that today, they will continue reading \u201cLife in the Pack\u201d and will continue practicing to meet these learning targets. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "7 minutes",
+        "15 minutes",
+        "discord",
+        "A. Share",
+        "5 minutes",
+        "self-evaluate their fluency"
+      ],
+      "problemSet": {
+        "title": "Lesson 6 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "3. Direct students\u2019 attention to the Asking Questions to Show Understanding anchor chart. Remind students that they have been using this anchor chart to record the questions they have while reading this text. Cold call a student to read the headings on the chart: \u201cQuestions that will help us better understand the text\u201d \u201cHow we might find the answer\u201d \u201cAnswer (complete when found)\u201d Invite students to turn and talk: \u201cHave any of our questions been answered?",
+            "problem": "3. Direct students\u2019 attention to the Asking Questions to Show Understanding anchor chart. Remind students that they have been using this anchor chart to record the questions they have while reading this text. Cold call a student to read the headings on the chart: \u201cQuestions that will help us better understand the text\u201d \u201cHow we might find the answer\u201d \u201cAnswer (complete when found)\u201d Invite students to turn and talk: \u201cHave any of our questions been answered?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "19) and find part of the text that they do not understand. Ask students to think about questions they have that will help them better understand this section. If needed while students are working, prompt by asking: \u201cAfter reading this section, what are you wondering about?",
+            "problem": "19) and find part of the text that they do not understand. Ask students to think about questions they have that will help them better understand this section. If needed while students are working, prompt by asking: \u201cAfter reading this section, what are you wondering about?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Read the first sentence of the last paragraph on page 17 aloud: \u201cThe pack will also share in caring for elder or injured members of the pack.\u201d Ask students to Think-Pair-Share: \u201cWhat does the word elder mean?",
+            "problem": "2. Read the first sentence of the last paragraph on page 17 aloud: \u201cThe pack will also share in caring for elder or injured members of the pack.\u201d Ask students to Think-Pair-Share: \u201cWhat does the word elder mean?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the main idea of the section \u201cLife in the Pack\u201d? What key details from the text help you understand the main idea?",
+            "problem": "What is the main idea of the section \u201cLife in the Pack\u201d? What key details from the text help you understand the main idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "In the last chapter, we learned that wolves are social animals. Look at the photographs and captions in this section. What evidence do you see to support that idea?",
+            "problem": "In the last chapter, we learned that wolves are social animals. Look at the photographs and captions in this section. What evidence do you see to support that idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l7": {
+      "id": "e-ela-m3b-u2-l7",
+      "code": "E.ELA.M3B.U2.L7",
+      "lessonNumber": 7,
+      "unitNumber": 2,
+      "title": "Lesson 7: Answer questions using specific details from informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 7 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can answer questions using specific details from informational text. (RI.3.1)",
+          "I can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.",
+          "A. Engaging the Reader and Unpacking Learning Targets (5 minutes) Ask students to take out their fluency self-assessments with reflections recorded on the back from homework. Remind students they were to self-assess fluency, reflect on individual progress, and then refine or revise their fluency goals. Ask students to turn to a nearby partner with whom they have not worked recently, to share fluency reflections and refined or revised goals. After 1 or 2 minutes, invite several students to share their thinking whole group. Focus students\u2019 attention on the learning targets and ask them to chorally read each one aloud: \u201cI can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d \u201cI can plan an informative paragraph about wolves using details from Face to Face with Wolves.\u201d Explain to students that these targets should be familiar to them since they have been working towards them throughout the unit. Clarify any misconceptions students may have about key terms or the targets as necessary. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "5 minutes",
+        "35 minutes",
+        "10 minutes",
+        "In this lesson",
+        "which began in Lesson 6",
+        "is designed as three lessons",
+        "however",
+        "Face-to-Face protocol",
+        "see Appendix",
+        "in fact"
+      ],
+      "problemSet": {
+        "title": "Lesson 7 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l8": {
+      "id": "e-ela-m3b-u2-l8",
+      "code": "E.ELA.M3B.U2.L8",
+      "lessonNumber": 8,
+      "unitNumber": 2,
+      "title": "Unit 2: Wolves in Fact: Informational Wildlife Research \u2014 Lesson 8",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 8 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can write informative/explanatory texts that convey ideas and information clearly. (W.3.2)",
+          "I can write a focus statement that states the topic of my informative paragraph.",
+          "A. Unpacking Learning Targets (2 minutes) Direct students\u2019 attention to the posted learning targets and invite them to follow along as you read aloud: \u201cI can write a focus statement that states the topic of my informative paragraph.\u201d \u201cI can write an informative paragraph about wolves using details from Face to Face with Wolves.\u201d Give students a moment to consider: \u201cBased on these targets, what will you be working on today?\u201d Cold call on students to share out whole group. Tell students that today they will use the planning they did in Lesson 7 to write an informational paragraph about wolves. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "30 minutes",
+        "definitions",
+        "During independent work",
+        "evidence",
+        "inference",
+        "detail"
+      ],
+      "problemSet": {
+        "title": "Lesson 8 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "7. In this lesson, students write an informational paragraph showing understanding by responding to the focus question for this section, \u201cHow does living in a pack help wolves survive?",
+            "problem": "7. In this lesson, students write an informational paragraph showing understanding by responding to the focus question for this section, \u201cHow does living in a pack help wolves survive?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1) and review as necessary. Ask: \u201cWhat features should our paragraphs have if they are informational paragraphs?",
+            "problem": "1) and review as necessary. Ask: \u201cWhat features should our paragraphs have if they are informational paragraphs?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "7. Ask: \u201cWhat is the topic of our paragraphs?",
+            "problem": "7. Ask: \u201cWhat is the topic of our paragraphs?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "After reading \u201cLife in the Pack,\u201d what have you learned about how living in a pack helps wolves survive?",
+            "problem": "After reading \u201cLife in the Pack,\u201d what have you learned about how living in a pack helps wolves survive?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can write informative/explanatory texts that convey ideas and information clearly. (W.3.2)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can write informative/explanatory texts that convey ideas and information clearly. (W.3.2)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l9": {
+      "id": "e-ela-m3b-u2-l9",
+      "code": "E.ELA.M3B.U2.L9",
+      "lessonNumber": 9,
+      "unitNumber": 2,
+      "title": "Lesson 9: Ask questions to deepen my understanding of informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.2",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 9 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can ask questions to deepen my understanding of informational text. (RI.3.1)",
+          "I can identify the main idea and supporting details of the section \u201cMaking a Comeback.\u201d",
+          "A. Engaging the Reader and Unpacking Learning Targets (7 minutes) Ask students to take out the informative paragraphs they drafted in Lesson 8 and revised for homework. Review directions for Milling to Music if needed. Tell students to quickly mill to find a partner they have not worked with recently. Once students are partnered, ask them to share one revision they made for homework with one another. After 1 or 2 minutes, invite a few volunteers to share their ideas whole group. Tell students to quickly mill to find a new partner. Once students are partnered, ask them to share another revision they made for homework with one another. When students have finished sharing, invite them to return to their seats. Focus students\u2019 attention on the learning targets and ask them to read them aloud with you: \u201cI can identify the main idea and supporting details of the section \u2018Making a Comeback.\u2019\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can ask questions to help me better understand a section from Face to Face with Wolves.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d Ask students to Think-Pair-Share: \u201cWhat types of strategies have we used to meet these learning targets?\u201d Listen for students to explain reading a text paragraph-by-paragraph when determining the gist, asking questions about sections they do not understand and recording these questions on an anchor chart, and using context clues to help them determine the meaning of words. Explain to students that today they will read the section \u201cMaking a Comeback\u201d and continue practicing to meet these learning targets. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "15 minutes",
+        "or reintroduced",
+        "livestock",
+        "fund",
+        "or raised money",
+        "or lowering",
+        "A. Share",
+        "5 minutes",
+        "self-evaluate their fluency"
+      ],
+      "problemSet": {
+        "title": "Lesson 9 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "10. The end goal of Lessons 9\u201311 is for students to be able to answer the focus question posed during Work Time A, \u201cAfter reading \u2018Making a Comeback,\u2019 what do you know about some of the problems faced by wolves?",
+            "problem": "10. The end goal of Lessons 9\u201311 is for students to be able to answer the focus question posed during Work Time A, \u201cAfter reading \u2018Making a Comeback,\u2019 what do you know about some of the problems faced by wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the main idea of the section \u201cMaking a Comeback\u201d? What key details from the text help you understand the main idea?",
+            "problem": "What is the main idea of the section \u201cMaking a Comeback\u201d? What key details from the text help you understand the main idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "After looking at the photographs and captions in this section, what questions do you have about wolves?",
+            "problem": "After looking at the photographs and captions in this section, what questions do you have about wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What do you think protection means? What words in the text make you think so? What do you think endangered means? What words in the text make you think so?",
+            "problem": "What do you think protection means? What words in the text make you think so? What do you think endangered means? What words in the text make you think so?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What do you think opposed means? What words in the text make you think so? The text says, \u201cLocal ranchers were opposed to the wolf reintroductions.\u201d Why might the ranchers not want wolves to be reintroduced to where they live?",
+            "problem": "What do you think opposed means? What words in the text make you think so? The text says, \u201cLocal ranchers were opposed to the wolf reintroductions.\u201d Why might the ranchers not want wolves to be reintroduced to where they live?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l10": {
+      "id": "e-ela-m3b-u2-l10",
+      "code": "E.ELA.M3B.U2.L10",
+      "lessonNumber": 10,
+      "unitNumber": 2,
+      "title": "Lesson 10: Answer questions using specific details from informational text. (ri.3.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.1",
+        "RI.3.4"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 10 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can answer questions using specific details from informational text. (RI.3.1)",
+          "I can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.",
+          "A. Engaging the Reader and Unpacking Learning Targets (5 minutes) Ask students to take out their fluency self-assessments with reflections recorded on the back from homework. Remind students they were to self-assess fluency, reflect on individual progress, then refine or revise their fluency goal. Ask students to turn to a nearby partner with whom they have not worked recently to share fluency reflections and refined or revised goals. After 1 or 2 minutes, invite several students to share their thinking whole group. Focus students\u2019 attention on the posted learning targets and ask them to chorally read each one aloud: \u201cI can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.\u201d \u201cI can actively listen and share in discussions with my peers.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d \u201cI can plan an informative paragraph about wolves using details from Face to Face with Wolves.\u201d Explain to students that they will reread the section started in Lesson 9 more closely. Clarify any misconceptions students may have about key terms or the targets as necessary. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "5 minutes",
+        "35 minutes",
+        "10 minutes",
+        "In this lesson",
+        "however",
+        "including prairie",
+        "woods",
+        "desert",
+        "and arctic regions"
+      ],
+      "problemSet": {
+        "title": "Lesson 10 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l11": {
+      "id": "e-ela-m3b-u2-l11",
+      "code": "E.ELA.M3B.U2.L11",
+      "lessonNumber": 11,
+      "unitNumber": 2,
+      "title": "Unit 2: Wolves in Fact: Informational Wildlife Research \u2014 Lesson 11",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 11 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can write informative/explanatory texts that convey ideas and information clearly. (W.3.2)",
+          "I can write an informative paragraph about wolves using details from Face to Face with Wolves.",
+          "A. Unpacking Learning Targets (2 minutes) Direct students\u2019 attention to the posted learning targets and read each one aloud: \u201cI can write an informative paragraph about wolves using details from Face to Face with Wolves.\u201d \u201cI can group supporting facts about a topic together in an informative paragraph.\u201d \u201cI can develop my topic with relevant facts, definitions, and details from my research in an informative paragraph.\u201d Give students a few moments to think about these targets. Ask: \u201cBased on these targets, what will you be working on today?\u201d Cold call on students to share out whole group. Tell students that today they will use the planning that they did in Lesson 10 to write another informational paragraph about wolves. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "25 minutes",
+        "definitions",
+        "from Lesson 10",
+        "in complete sentences",
+        "During independent work"
+      ],
+      "problemSet": {
+        "title": "Lesson 11 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "10. In this lesson, students write an informational paragraph showing understanding by responding to the focus question, \u201cAfter reading \u2018Making a Comeback,\u2019 what have you learned about some of the problems faced by wolves?",
+            "problem": "10. In this lesson, students write an informational paragraph showing understanding by responding to the focus question, \u201cAfter reading \u2018Making a Comeback,\u2019 what have you learned about some of the problems faced by wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "10) and display Paragraph Writing Accordion graphic organizer (answers, for teacher reference; from Lesson 10). Point out that they identified the topic for their paragraphs when planning in Lesson 10. Ask: \u201cWhat is the topic of our paragraph?",
+            "problem": "10) and display Paragraph Writing Accordion graphic organizer (answers, for teacher reference; from Lesson 10). Point out that they identified the topic for their paragraphs when planning in Lesson 10. Ask: \u201cWhat is the topic of our paragraph?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "10. Display the Model Paragraph Writing Accordion graphic organizer. Model revising this graphic organizer for grouping supporting facts. Be sure to model: Looking at each detail and corresponding Explain box and checking that the notes in the Explain box support the notes in the Detail box Revising the notes in the Explain box so they support the Detail box Looking back in Face to Face With Wolves to confirm facts and details Invite students to reread their Paragraph Writing Accordion graphic organizers and revise to ensure that they have grouped supporting facts. Circulate and support students while they work, prompting if necessary by asking questions like: \u201cHow does that fact support your topic?",
+            "problem": "10. Display the Model Paragraph Writing Accordion graphic organizer. Model revising this graphic organizer for grouping supporting facts. Be sure to model: Looking at each detail and corresponding Explain box and checking that the notes in the Explain box support the notes in the Detail box Revising the notes in the Explain box so they support the Detail box Looking back in Face to Face With Wolves to confirm facts and details Invite students to reread their Paragraph Writing Accordion graphic organizers and revise to ensure that they have grouped supporting facts. Circulate and support students while they work, prompting if necessary by asking questions like: \u201cHow does that fact support your topic?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "After reading \u201cMaking a Comeback,\u201d what have you learned about some of the problems faced by wolves? What are some solutions to these problems?",
+            "problem": "After reading \u201cMaking a Comeback,\u201d what have you learned about some of the problems faced by wolves? What are some solutions to these problems?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can write informative/explanatory texts that convey ideas and information clearly. (W.3.2)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can write informative/explanatory texts that convey ideas and information clearly. (W.3.2)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u2-l12": {
+      "id": "e-ela-m3b-u2-l12",
+      "code": "E.ELA.M3B.U2.L12",
+      "lessonNumber": 12,
+      "unitNumber": 2,
+      "title": "Lesson 12: Determine the main idea of an informational text. (ri.3.2)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RI.3.2",
+        "RI.3.4",
+        "RI.3.6"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Gray Wolf Pack Behavior",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 12 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can determine the main idea of an informational text. (RI.3.2)",
+          "I can determine the main idea of \u201cHow YOU Can Help.\u201d",
+          "B. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning targets. Invite them to read them aloud with you: \u201cI can determine the main idea of \u2018How YOU Can Help.\u2019\u201d \u201cI can identify specific facts and details about the appearance and behaviors of wolves from Face to Face with Wolves.\u201d \u201cI can find the meanings of unfamiliar words to help me better understand Face to Face with Wolves.\u201d \u201cI can identify the author\u2019s point of view about wolves.\u201d \u201cI can write an informative paragraph about wolves using details from Face to Face with Wolves.\u201d Tell students that today they are going to \u201cshow what they know\u201d about reading closely. They will read another section from Face to Face with Wolves and answer questions about what they have read. Direct students\u2019 attention to the posted Close Readers Do These Things anchor chart and ask: \u201cWhat have we been learning about how to read closely?\u201d \u201cWhat specifically have we been learning about how to read informational text to build expertise on a topic?\u201d Listen for students to offer comments similar to the learning targets. Probe as needed, emphasizing the importance of rereading, determining the gist, identifying specific facts and details in the text to support answers, and looking back in the text to determine the meaning of unfamiliar words. Tell students that these are exactly the skills that they will get to demonstrate on their End of Unit 2 Assessments. Discussing and clarifying the language of learning targets helps build academic vocabulary."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 12 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. According to Face to Face with Wolves, what is one way people can help protect wolves?",
+            "problem": "2. According to Face to Face with Wolves, what is one way people can help protect wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "4. What details from the text and/or photographs support your answer to Question 3?",
+            "problem": "4. What details from the text and/or photographs support your answer to Question 3?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "5. What is Jim Brandenburg\u2019s opinion about wolves?",
+            "problem": "5. What is Jim Brandenburg\u2019s opinion about wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "6. What details from the text and or/photographs support your answer to Question 5?",
+            "problem": "6. What details from the text and or/photographs support your answer to Question 5?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. According to Face to Face With Wolves, what is one way people can help protect wolves?",
+            "problem": "2. According to Face to Face With Wolves, what is one way people can help protect wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l1": {
+      "id": "e-ela-m3b-u3-l1",
+      "code": "E.ELA.M3B.U3.L1",
+      "lessonNumber": 1,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 1",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 1 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can craft narrative texts about real or imagined experiences or events. (W.3.3)",
+          "I can use a model to generate the criteria of a strong narrative. Criteria of a Strong Narrative note-catcher Criteria of a Strong Narrative anchor chart",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can use a model to generate the criteria of a strong narrative.\u201d Ask students to discuss with an elbow partner: \u201cWhat is a narrative?\u201d Ask for volunteers to share. Listen for students to explain that a narrative is a story. Ask students to discuss with an elbow partner: \u201cWhat are criteria and why do we generate criteria?\u201d Ask for volunteers to share. Listen for students to explain that criteria are a list of standards used to guide them in their work so that when writing a narrative they have strong guidelines. Ask students to discuss with an elbow partner: \u201cWhat is a strong narrative? What does this mean?\u201d Cold call students to share. Listen for students to explain that a strong narrative is one that people want to read all the way to the end and when they have finished, they want to read it again because they enjoyed it so much. Explain to students that the model narrative they are going to be using to generate the criteria of a strong narrative is Lon Po Po, the story they read in Unit 1. Learning targets are a research-based strategy that helps all students, especially challenged learners. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity.",
+          "I can create a wolf character using facts and details from my research. (W3.2b, W.3.3a) I have used at least two facts and details from my research to create my wolf character. I have used one fact or detail from my research to create my wolf character. I have not used any facts or details from my research to create my wolf character."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 1 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Ask students to discuss with an elbow partner: \u201cHow can we figure out the criteria of a strong narrative?",
+            "problem": "2. Ask students to discuss with an elbow partner: \u201cHow can we figure out the criteria of a strong narrative?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Why is Lon Po Po a story that people want to read? Why is it a strong narrative?",
+            "problem": "Why is Lon Po Po a story that people want to read? Why is it a strong narrative?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can craft narrative texts about real or imagined experiences or events. (W.3.3)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can craft narrative texts about real or imagined experiences or events. (W.3.3)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l2": {
+      "id": "e-ela-m3b-u3-l2",
+      "code": "E.ELA.M3B.U3.L2",
+      "lessonNumber": 2,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 2",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 2 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can craft narrative texts about real or imagined experiences or events. (W.3.3)",
+          "I can choose a problem that real wolves face to write about in my Wolf Narrative. Wolf Character Profile graphic organizer: Part 1",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can choose a problem that real wolves face to write about in my Wolf Narrative.\u201d Ask students to discuss with an elbow partner: \u201cWhere can you find a problem that real wolves face?\u201d Cold call students to share their responses. Listen for students to explain that they have already gathered facts and details about real wolves that could be used in a narrative in Unit 2 and recorded them on the Who is the Wolf in Fact? anchor chart Tell students they are going to revisit Face to Face with Wolves and the facts and details they collected in Unit 2 to choose a problem. Learning targets are a research-based strategy that helps all students, especially challenged learners. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 2 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1) Wolf Character Profile graphic organizer: Part 1 (one per student and one to display) Wolf Narrative model (from Unit 2, Lesson 1; one per student) Who is the Wolf in Fact?",
+            "problem": "1) Wolf Character Profile graphic organizer: Part 1 (one per student and one to display) Wolf Narrative model (from Unit 2, Lesson 1; one per student) Who is the Wolf in Fact?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1. Remind students that in Unit 2 they read the informational text Face to Face with Wolves and recorded problems faced by real wolves that they could use in a narrative about real wolves on the Who is the Wolf in Fact?",
+            "problem": "1. Remind students that in Unit 2 they read the informational text Face to Face with Wolves and recorded problems faced by real wolves that they could use in a narrative about real wolves on the Who is the Wolf in Fact?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Emphasize that the appearance of their wolf characters should be based on real wolves. Encourage students to talk to their partners about ideas before recording anything on their organizers. Once again remind students that they are not to draw the picture of the wolf, as they will be doing this for homework. Circulate to support students in filling out their organizers. Ask guiding questions: \u201cHow do these features work with the problem you have chosen?",
+            "problem": "2. Emphasize that the appearance of their wolf characters should be based on real wolves. Encourage students to talk to their partners about ideas before recording anything on their organizers. Once again remind students that they are not to draw the picture of the wolf, as they will be doing this for homework. Circulate to support students in filling out their organizers. Ask guiding questions: \u201cHow do these features work with the problem you have chosen?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Problem faced by real wolves?",
+            "problem": "Problem faced by real wolves?",
+            "solution": "A metal trap set by humans to catch small animals like rabbits and squirrels, which is what Little Foot gets caught in",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "APPEARANCE How does your wolf look? Does it have any distinct characteristics?",
+            "problem": "APPEARANCE How does your wolf look? Does it have any distinct characteristics?",
+            "solution": "PICTURE OF MY WOLF Label your picture to show the distinct characteristics",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l3": {
+      "id": "e-ela-m3b-u3-l3",
+      "code": "E.ELA.M3B.U3.L3",
+      "lessonNumber": 3,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 3",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 3 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can craft narrative texts about real or imagined experiences or events. (W.3.3)",
+          "I can plan the character traits, special abilities, strengths, and weaknesses of the main wolf character in my Wolf Narrative. Wolf Character Profile graphic organizer: Part 2",
+          "A. Sharing Homework and Unpacking Learning Targets (10 minutes) Focus whole group and ask: \u201cWhich facts and details did you use from your research in Unit 2 to draw and label your wolf?\u201d Invite students to retrieve their Wolf Character Profile graphic organizer: Part 1 and give them a couple of minutes to think about their answers. Pair students up and invite them to share the labeled pictures they drew for homework with each other. Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can plan the character traits, special abilities, strengths, and weaknesses of the main wolf character in my Wolf Narrative.\u201d Remind students that in the previous lesson they used facts and details to create the appearance of their wolf. Tell them that in this lesson they are going to plan the character traits, special abilities, strengths, and weaknesses of their main wolf character. Asking students to share their homework makes them accountable for doing it and gives you the opportunity to determine who is not completing their homework. It also helps set up the thinking for the rest of the lesson. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 3 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Distribute three different colored pencils to each student. Invite students to read along silently as you read each section of the graphic organizer aloud. Encourage students to ask questions about anything they don\u2019t understand. Explain that students are going to use this Part 2 organizer to finish planning their main wolf characters and begin planning other characters in their narratives. Tell students that the Character Traits column will give them a chance to plan what their wolf is going to be like\u2014the personality it will have and the behavior and actions it demonstrates. Provide some examples: \u201cHe might be an angry wolf who gets into trouble with the alpha male because he loses his temper with the other wolves; he might be a kind wolf who always looks after the old, sick, and injured wolves in the pack; or she might be a very clever wolf who is able to solve problems quickly.\u201d Direct students to take out their Wolf Narrative model. Reread the model aloud as students follow along silently. Invite students to work in pairs to identify the details in the model that suggest Little Foot\u2019s personality, actions, and behaviors. Encourage them to underline those behaviors using one of the colored pencils. Ask students to discuss in pairs: \u201cHow would you describe Little Foot\u2019s character traits in the Wolf Narrative model?",
+            "problem": "2. Distribute three different colored pencils to each student. Invite students to read along silently as you read each section of the graphic organizer aloud. Encourage students to ask questions about anything they don\u2019t understand. Explain that students are going to use this Part 2 organizer to finish planning their main wolf characters and begin planning other characters in their narratives. Tell students that the Character Traits column will give them a chance to plan what their wolf is going to be like\u2014the personality it will have and the behavior and actions it demonstrates. Provide some examples: \u201cHe might be an angry wolf who gets into trouble with the alpha male because he loses his temper with the other wolves; he might be a kind wolf who always looks after the old, sick, and injured wolves in the pack; or she might be a very clever wolf who is able to solve problems quickly.\u201d Direct students to take out their Wolf Narrative model. Reread the model aloud as students follow along silently. Invite students to work in pairs to identify the details in the model that suggest Little Foot\u2019s personality, actions, and behaviors. Encourage them to underline those behaviors using one of the colored pencils. Ask students to discuss in pairs: \u201cHow would you describe Little Foot\u2019s character traits in the Wolf Narrative model?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Invite students to work in pairs to identify any details in the Wolf Narrative model about the other wolf characters. Encourage them to underline details about other wolf characters in a fourth color. Ask students to discuss in pairs: \u201cWho are the other wolves in the pack?",
+            "problem": "2. Invite students to work in pairs to identify any details in the Wolf Narrative model about the other wolf characters. Encourage them to underline details about other wolf characters in a fourth color. Ask students to discuss in pairs: \u201cWho are the other wolves in the pack?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "CHARACTER TRAITS? (personality, behaviors, and actions) What kind of character traits does it have? How does it behave? What does it do?",
+            "problem": "CHARACTER TRAITS? (personality, behaviors, and actions) What kind of character traits does it have? How does it behave? What does it do?",
+            "solution": "STRENGTHS, SPECIAL ABILITIES, OR WEAKNESSES? What is your wolf particularly good or bad at? Why?",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "STRENGTHS, SPECIAL ABILITIES, OR WEAKNESSES? What is your wolf particularly good or bad at? Why?",
+            "problem": "STRENGTHS, SPECIAL ABILITIES, OR WEAKNESSES? What is your wolf particularly good or bad at? Why?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How many wolves in the pack?",
+            "problem": "How many wolves in the pack?",
+            "solution": "seven that we know of",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l4": {
+      "id": "e-ela-m3b-u3-l4",
+      "code": "E.ELA.M3B.U3.L4",
+      "lessonNumber": 4,
+      "unitNumber": 3,
+      "title": "Lesson 4: Describe how parts of a story build on one another. (rl.3.5)",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.5",
+        "RL.3.2"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 4 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can describe how parts of a story build on one another. (RL.3.5)",
+          "I can deconstruct the structure of a narrative and explain how it is organized. Narrative Elements graphic organizer",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can deconstruct the structure of a narrative and explain how it is organized. Ask students to discuss with an elbow partner: \u201cWhat does \u2018construct\u2019 mean?\u201d Select volunteers to share their ideas with the group. Listen for students to explain that construct means to put something together. Ask students to discuss with an elbow partner: \u201cSo what does deconstruct mean? How does adding the letters \u201cde-,\u201d which is called the prefix, change the meaning of the word?\u201d Cold call students to share their responses. Listen for students to explain that \u201cde-\u201d means the opposite of the word, or to remove, so deconstruct means to take apart. Ask students to discuss with an elbow partner: \u201cHow can taking apart the narrative to see how it is organized help you to write your own narratives?\u201d Cold call students to share their responses. Listen for students to explain that deconstructing the narrative, or taking it apart, can help them to understand the structure of the narrative, which will help them learn how to organize their own ideas into narratives. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 4 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1. Distribute and display the Narrative Elements graphic organizer. Invite students to discuss their notices and wonders with an elbow partner. Select volunteers to share their notices and wonders with the whole group. Listen for students to identify that this organizer is the same as the Narrative Elements anchor chart. Remind students what they will record in each column of the organizer. Tell students that they are going to work in pairs, using this organizer to deconstruct the Wolf Narrative model. Invite students to retrieve their Wolf Narrative models. Select volunteers to help you read the Wolf Narrative model aloud while the rest of the group follows along silently. Model how to fill in the Narrative Elements graphic organizer. Ask students to discuss with an elbow partner: \u201cWhat is the setting?",
+            "problem": "1. Distribute and display the Narrative Elements graphic organizer. Invite students to discuss their notices and wonders with an elbow partner. Select volunteers to share their notices and wonders with the whole group. Listen for students to identify that this organizer is the same as the Narrative Elements anchor chart. Remind students what they will record in each column of the organizer. Tell students that they are going to work in pairs, using this organizer to deconstruct the Wolf Narrative model. Invite students to retrieve their Wolf Narrative models. Select volunteers to help you read the Wolf Narrative model aloud while the rest of the group follows along silently. Model how to fill in the Narrative Elements graphic organizer. Ask students to discuss with an elbow partner: \u201cWhat is the setting?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the setting of the narrative?",
+            "problem": "What is the setting of the narrative?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Who is the main character in the narrative?",
+            "problem": "Who is the main character in the narrative?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the solution?",
+            "problem": "What is the solution?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can describe how parts of a story build on one another. (RL.3.5)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can describe how parts of a story build on one another. (RL.3.5)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l5": {
+      "id": "e-ela-m3b-u3-l5",
+      "code": "E.ELA.M3B.U3.L5",
+      "lessonNumber": 5,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 5",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 5 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can craft narrative texts about real or imagined experiences or events. (W.3.3)",
+          "I can use the Narrative Elements graphic organizer to plan my Wolf Narrative. Narrative Elements graphic organizer",
+          "Opening Sharing Homework and Unpacking Learning Targets (10 minutes) Work Time Reviewing the Organization and Structure of the Wolf Narrative Model (15 minutes) Planning the Wolf Narrative (20 minutes) Closing and Assessment New Partner Share (15 minutes) Homework Continue reading your independent reading book. In this lesson, students plan their Wolf Narratives using the Narrative Elements graphic organizer. At the end of the lesson, collect the completed organizers and provide feedback. Students will use this feedback in Lesson 8 to revise their plans for the Mid-Unit 3 Assessment. Provide feedback using these two sections of the Narrative Writing Rubric (from Lesson 1):",
+          "A. Sharing Homework and Unpacking Learning Targets (10 minutes) Remind students that for homework they were asked to use the facts and details they gathered in Unit 2 and from Face to Face with Wolves to draw a picture of the setting for their Wolf Narratives. Let students know they are going to use Mix and Mingle to share their homework. Review Mix and Mingle as necessary: Play music. Invite students to move around the room with their drawings of their setting. Stop the music after 15 seconds. Invite students to use their pictures to describe their setting with the person standing closest to them. Repeat Steps 1\u20134 three more times. Make it clear that students will be using their picture to help them plan their own Wolf Narratives in this lesson. Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can use the Narrative Elements graphic organizer to plan my Wolf Narrative.\u201d Remind students that they were first introduced to the Narrative Elements graphic organizer in an anchor chart in Unit 1, which they used to deconstruct the fables and stories they read. Remind them that they also used the graphic organizer to deconstruct the Wolf Narrative model in the previous lesson. Explain that in addition to using the organizer to deconstruct the organization of narratives, students can also use it to plan the organization of their narratives. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 5 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l7": {
+      "id": "e-ela-m3b-u3-l7",
+      "code": "E.ELA.M3B.U3.L7",
+      "lessonNumber": 7,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 7",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.7"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 7 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain how an illustration contributes to the narrative (e.g., mood, tone, character, setting). (RL.3.7)",
+          "I can draw pictures to illustrate more clearly a mood, tone, character, or setting in my Wolf Narrative. Illustration Planning graphic organizer",
+          "A. Unpacking Learning Targets and Sharing Homework (10 minutes) Display the first excerpt on the dialogue homework (answers, for teacher reference), covering the rest of the questions (including the answer key for the first excerpt). Invite students to consult their completed dialogue homework and suggest what was wrong with the first excerpt. Uncover the answer key and point out the issues (in bold and underlined). Repeat with the other excerpts. Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can draw pictures to illustrate more clearly a mood, tone, character, or setting in my Wolf Narrative.\u201d Ask students to discuss with an elbow partner: \u201cWhat does illustrate mean?\u201d Select volunteers to share their responses. Listen for and guide students to understand that illustrate has two meanings. It can mean to draw pictures to accompany text or a narrative, like the illustrations in a book. Illustrate also means to explain or make clear. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 7 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Why are the illustrations in Lon Po Po appealing? How do they add meaning to the narrative? What do we understand from the illustrations that we might not understand from just reading the words?",
+            "problem": "Why are the illustrations in Lon Po Po appealing? How do they add meaning to the narrative? What do we understand from the illustrations that we might not understand from just reading the words?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain how an illustration contributes to the narrative (e.g., mood, tone, character, setting). (RL.3.7)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain how an illustration contributes to the narrative (e.g., mood, tone, character, setting). (RL.3.7)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l9": {
+      "id": "e-ela-m3b-u3-l9",
+      "code": "E.ELA.M3B.U3.L9",
+      "lessonNumber": 9,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 9",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 9 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can craft narrative texts about real or imagined experiences or events. (W.3.3)",
+          "I can share my story orally.",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning target and read it aloud: \u201cI can share my story orally.\u201d Ask students to discuss with an elbow partner: \u201cWhat does orally mean?\u201d Select volunteers to share their responses. Listen for students to explain that it means to say something aloud. Tell students that to prepare for drafting their Wolf Narratives in the next lesson, they are going to practice saying it aloud. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 9 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Did the author introduce the main character and setting at the beginning of the story?",
+            "problem": "Did the author introduce the main character and setting at the beginning of the story?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Did the author include details about real wolves?",
+            "problem": "Did the author include details about real wolves?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Did the events lead up to the problem?",
+            "problem": "Did the events lead up to the problem?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Was there anything confusing in the sequence of events?",
+            "problem": "Was there anything confusing in the sequence of events?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Did the solution solve the problem?",
+            "problem": "Did the solution solve the problem?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l10": {
+      "id": "e-ela-m3b-u3-l10",
+      "code": "E.ELA.M3B.U3.L10",
+      "lessonNumber": 10,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 10",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 10 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can craft narrative texts about real or imagined experiences or events. (W.3.3)",
+          "I can use temporal words and phrases to show the sequence of events in my Wolf Narrative.",
+          "A. Unpacking Learning Targets and Receiving Feedback (10 minutes) Direct students\u2019 attention to the posted learning targets and read them aloud: \u201cI can use temporal words and phrases to show the sequence of events in my Wolf Narrative.\u201d \u201cI can draft a narrative about a problem encountered by real wolves using details and descriptions about real wolves from Face to Face with Wolves.\u201d Tell students that this in this lesson they will begin drafting their Wolf Narratives for the End of Unit 3 Assessment. Tell students that that they will explore the language in the first learning target in detail in the next part of the lesson. Return students\u2019 Mid-Unit 3 Assessments: Revising Wolf Narrative plans. Invite students to spend 2 or 3 minutes reading through your feedback. Invite students to write their names on the board if they have questions so you can circulate later in the lesson to answer those questions. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 10 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l11": {
+      "id": "e-ela-m3b-u3-l11",
+      "code": "E.ELA.M3B.U3.L11",
+      "lessonNumber": 11,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 11",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.1",
+        "RI.3.1",
+        "W.3.1",
+        "SL.3.1"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 11 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can demonstrate command of the conventions of standard English grammar and usage when writing or speaking. (L.3.1)",
+          "I can use coordinating and subordinating conjunctions in my Wolf Narrative.",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning targets and read them aloud: \u201cI can use coordinating and subordinating conjunctions in my Wolf Narrative.\u201d \u201cI can write simple, complex, and compound sentences in my Wolf Narrative.\u201d Display the Narrative Writing Rubric. Point out that the second learning target is listed in the Conventions section. Tell students that many of the words in these learning targets may be unfamiliar at the moment, but in this lesson students approach the learning targets one at a time to learn more about what they mean, analyze the Wolf Narrative model, and then revise their Wolf Narrative drafts. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity.",
+          "Cold call students to share their responses. Listen for: \u201cA simple sentence has only one thought, whereas a compound sentence has two thoughts. A compound sentence can be divided into two simple sentences..\u201d Ask students to discuss with their partners: \u201cHow are compound and complex sentences different?\u201d Select volunteers to share their responses. Listen for: \u201cCompound sentences have two thoughts and can be divided into two simple sentences. Complex sentences only have one complete thought and then another part that needs the complete thought to make sense. Complex sentences cannot be divided into two simple sentences.\u201d Explain that, according to the Narrative Writing Rubric, students need to use all of those kinds of sentences in their writing. Direct students\u2019 attention to the first learning target: \u201cI can use coordinating and subordinating conjunctions in my Wolf Narrative.\u201d Remind students of the coordinating conjunctions listed with the compound sentence description on the simple, compound, and complex sentence examples and remind students that coordinating conjunctions are used to join compound sentences. Remind students of the subordinating conjunctions listed with the complex sentence description and remind them that subordinating conjunctions are used to begin complex sentences. Focus students\u2019 attention on the complex sentence examples on the handout. Invite students to put something over the subordinating conjunction \u201cbecause\u201d that begins the first sentence. Ask students to discuss in pairs: \u201cWhat do you notice about the sentence now?\u201d Select a volunteer to share his or her ideas. Listen for: \u201cWithout the subordinating conjunction at the beginning, the sentence could be a compound sentence\u2014two complete thoughts\u2014if a coordinating clause was used in the middle.\u201d Emphasize that the subordinating clause at the beginning makes the first part of the sentence dependent on the complete thought, which makes the sentence complex. Invite students to retrieve their Wolf Narrative models. Ask pairs to find one example of a simple sentence. Select a volunteer to share the sentence he or she found and clarify whether or not it is a correct example of a simple sentence. If the student is incorrect, use the sentence example handout to explain why. Ask pairs to find one example of a compound sentence."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 11 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "e-ela-m3b-u3-l12": {
+      "id": "e-ela-m3b-u3-l12",
+      "code": "E.ELA.M3B.U3.L12",
+      "lessonNumber": 12,
+      "unitNumber": 3,
+      "title": "Unit 3: Writing a Realistic Wolf Narrative \u2014 Lesson 12",
+      "subject": "ela",
+      "gradeLevel": "Grade 3",
+      "standards": [
+        "RL.3.7"
+      ],
+      "reading": {
+        "title": "Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+        "author": "Ed Young & Jim Brandenburg",
+        "source": "Face to Face with Wolves",
+        "section": "Keystone Predators & Ecosystems",
+        "url": "/library/?page=wolves-in-fact-and-fiction"
+      },
+      "overview": {
+        "title": "Lesson 12 Overview & Learning Targets",
+        "pill": "Unit 3 &bull; Ed Young & Jim Brandenburg",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can demonstrate command of the conventions of standard English grammar and usage when writing or speaking. (L.3.1)",
+          "I can use adjectives to describe nouns in my Wolf Narrative.",
+          "A. Unpacking Learning Targets (5 minutes) Direct students\u2019 attention to the posted learning targets and read the first two aloud: \u201cI can use adjectives to describe nouns in my Wolf Narrative.\u201d \u201cI can use adverbs to describe actions in my Wolf Narrative.\u201d Display the Narrative Writing Rubric. Point out that these learning targets are criteria listed in the Conventions section on the rubric. Tell students that many of the words in these learning targets may be unfamiliar at the moment, but in this lesson they approach the learning targets one at a time to learn more about what they mean, analyze the Wolf Narrative model, and then add some adjectives and adverbs to their Wolf Narrative drafts. Direct students\u2019 attention back to the posted learning targets and read the final one aloud: \u201cI can illustrate my Wolf Narrative and explain how the illustrations contribute to my narrative.\u201d Ask students to discuss with an elbow partner: \u201cWhat does illustrate mean?\u201d Select volunteers to share their responses. Listen for students to explain that illustrate has two meanings. Illustrate can mean draw pictures to accompany text or a story, like the illustrations in a book. Illustrate also means to explain or make clear. Remind students that illustrations in a story are not just pictures\u2014they are pictures that give the reader extra clues or emphasize something that the author wants us to understand. Posting learning targets allows students to reference them throughout the lesson to check their understanding. The learning targets also provide a reminder to students and teachers about the intended learning behind a given lesson or activity.",
+          "A. Analyzing the Wolf Narrative Model: Adjectives and Adverbs (20 minutes) Distribute dictionaries. Remind students of the first two learning targets: \u201cI can use adjectives to describe nouns in my Wolf Narrative.\u201d \u201cI can use adverbs to describe actions in my Wolf Narrative.\u201d Ask students to discuss with an elbow partner, using a dictionary if they need to: \u201cWhat is an adjective?\u201d Cold call students. Listen for and guide students to understand that an adjective is a describing word. Suggest an example: the enormous pizza. Ask students to discuss with their partners: \u201cWhat is the describing word?\u201d Select volunteers to share their responses. Listen for students to explain that \u201cenormous\u201d is the describing word\u2014it describes the size of the pizza. Ask students to discuss with an elbow partner, using a dictionary if they need to: \u201cWhat is a noun?\u201d Select volunteers to share their responses. Listen for and guide students to understand that a noun is the name of a thing or a person. For example, pencil, Jill, hand, etc. Return to the example: the enormous pizza. Ask students to discuss with their partners: \u201cSo what is the noun?\u201d Cold call students to share their responses. Listen for and guide students to understand that \u201cpizza\u201d is the noun. Pizza is the name of the thing being described. Pair students up and invite them to retrieve their Wolf Narrative models. Display and distribute the Adjective, Noun, Adverb, and Action note-catcher. Model how to fill in the Adjective and Noun columns using the first paragraph of the Wolf Narrative model. Refer to the Adjective, Noun, Adverb, and Action note-catcher (answers, for teacher reference) as a guide. Asking students to identify examples of adjectives and adverbs in the model narrative will help them to understand how those words have been used to paint a clearer picture for the reader, which they can then apply to their own work."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 12 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves",
+          "url": "/library/?page=wolves-in-fact-and-fiction"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "3) and record any adjectives they find and the nouns they describe on their note-catchers. Circulate to support students. Ask guiding questions: \u201cWhat is the noun here?",
+            "problem": "3) and record any adjectives they find and the nouns they describe on their note-catchers. Circulate to support students. Ask guiding questions: \u201cWhat is the noun here?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "11. Distribute highlighters. Invite students to read through their Wolf Narratives twice. During the first read, they should use one color to highlight the adjectives that describe nouns. During the second read, they should use the other color to highlight the adverbs describing actions. Explain that the aim of this exercise is for students to quickly see how many adjectives and adverbs they have used. As students begin to finish, refocus whole group and explain that highlighting should have revealed gaps where they are missing either adverbs or adjectives or both. Tell students that they are going to add two more adverbs to describe actions and two more adjectives to describe nouns to their writing. Explain that rather than rewriting their narratives, they should just draw a star where they want to add a word, and write the word in the margin of that line. Identify a student who clearly has a number of gaps that could be filled and display his or her work as you model the process for all students to see. Circulate to support students. Ask guiding questions: \u201cWhy does this noun need an adjective?",
+            "problem": "11. Distribute highlighters. Invite students to read through their Wolf Narratives twice. During the first read, they should use one color to highlight the adjectives that describe nouns. During the second read, they should use the other color to highlight the adverbs describing actions. Explain that the aim of this exercise is for students to quickly see how many adjectives and adverbs they have used. As students begin to finish, refocus whole group and explain that highlighting should have revealed gaps where they are missing either adverbs or adjectives or both. Tell students that they are going to add two more adverbs to describe actions and two more adjectives to describe nouns to their writing. Explain that rather than rewriting their narratives, they should just draw a star where they want to add a word, and write the word in the margin of that line. Identify a student who clearly has a number of gaps that could be filled and display his or her work as you model the process for all students to see. Circulate to support students. Ask guiding questions: \u201cWhy does this noun need an adjective?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can demonstrate command of the conventions of standard English grammar and usage when writing or speaking. (L.3.1)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can demonstrate command of the conventions of standard English grammar and usage when writing or speaking. (L.3.1)') using two details from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Wolves in Fact and Fiction: Lon Po Po and Face to Face with Wolves to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    }
+  }
+}

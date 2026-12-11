@@ -67,8 +67,6 @@
                 <ul class="footer-links">
                     <li class="footer-link-item"><a href="/pages/contact.php"><i
                                 class="fas fa-envelope footer-link-icon"></i> Contact Us</a></li>
-                    <li class="footer-link-item"><a href="/pages/community.php"><i
-                                class="fas fa-users-cog footer-link-icon"></i> Community Hub</a></li>
                     <li class="footer-link-item"><a href="/student/index.php"><i
                                 class="fas fa-home footer-link-icon"></i> For Students</a></li>
                     <li class="footer-link-item"><a href="/pages/parents.php"><i
@@ -98,9 +96,9 @@
 
         <!-- Version Status & Release Info Strip (WCAG Operable) -->
         <?php
-        $siteVersion = defined('HL_SITE_VERSION') ? HL_SITE_VERSION : 'v2.48.0';
-        $siteVersionLabel = defined('HL_SITE_VERSION_LABEL') ? HL_SITE_VERSION_LABEL : 'November 2026 Grade 5 ELA & Upper Elementary Launch Release';
-        $siteVersionSummary = defined('HL_SITE_VERSION_SUMMARY') ? HL_SITE_VERSION_SUMMARY : 'Grade 5 ELA (Level G) Complete Across All 6 Modules (224 Lessons), 10 Dedicated Digital Library Reading Pages; Launch of Upper Elementary ELA Band; Platform Lessons Reach 3,236 Total';
+        $siteVersion = defined('HL_SITE_VERSION') ? HL_SITE_VERSION : 'v2.49.0';
+        $siteVersionLabel = defined('HL_SITE_VERSION_LABEL') ? HL_SITE_VERSION_LABEL : 'December 2026 Complete Pre-K–12 ELA & Modular Registry Release';
+        $siteVersionSummary = defined('HL_SITE_VERSION_SUMMARY') ? HL_SITE_VERSION_SUMMARY : '100% Pre-K through Grade 12 ELA Complete (2,835 Lessons Across 14 Grades & 122 Digital Library Reading Pages); Grades Pre-K–4 Built; Redundant Monolithic lessons.json Retired';
         ?>
         <div class="footer-version-strip" role="region" aria-label="Platform Version Information">
             <div class="footer-version-info">
@@ -273,9 +271,24 @@
                 </span>
             </div>
             <p class="footer-vmodal-lead">
-                Version <?= htmlspecialchars($siteVersion) ?> launches the <strong>Upper Elementary English Language Arts Band</strong>, delivering Grade 5 (Level G) across all 6 EngageNY / Expeditionary Learning modules (Modules 1, 2A, 2B, 3A, 3B, and 4 — 224 total lessons) alongside 10 dedicated Digital Library reading pages, expanding total platform curriculum lessons to <strong>3,236 lessons</strong>.
+                Version <?= htmlspecialchars($siteVersion) ?> achieves <strong>100% Pre-K through Grade 12 English Language Arts Completion</strong> across all 14 grade levels (Levels A–N, <strong>2,835 total ELA lessons</strong>) supported by <strong>122 Digital Library reading pages</strong>, while retiring the redundant monolithic <code>lessons.json</code> registry in favor of cohesive module-level datasets.
             </p>
             <ul class="footer-vmodal-features">
+                <li class="footer-vmodal-feature-item">
+                    <div class="footer-vmodal-feature-icon" aria-hidden="true" style="background: rgba(14, 165, 233, 0.15); color: #0284c7;">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="footer-vmodal-feature-text">
+                        <strong>Complete Pre-K through Grade 4 ELA Buildout (v2.49.0):</strong> Finished all remaining elementary and early childhood ELA grades across Levels A–F (<strong>1,356 new lessons</strong>):
+                        <ul style="margin: 0.35rem 0 0 1rem; padding: 0; font-size: 0.85rem; color: var(--color-text-secondary, #475569); line-height: 1.5;">
+                            <li><strong>Grade 4 (Level F — 241 Lessons):</strong> 7 EngageNY modules covering Haudenosaunee oral tradition, <em>Love That Dog</em> &amp; poetry, Colonial America, animal defenses, simple machines, the American Revolution (<em>Divided Loyalties</em>), and voting rights (<em>The Hope Chest</em>).</li>
+                            <li><strong>Grade 3 (Level E — 213 Lessons):</strong> 6 EngageNY modules covering global literacy (<em>My Librarian Is a Camel</em>), frogs &amp; adaptations, world cultures, <em>Peter Pan</em>, wolves in fact and fiction, and freshwater conservation (<em>One Well</em>).</li>
+                            <li><strong>Grades K–2 &amp; Pre-K (Levels A–D — 902 Lessons):</strong> Complete Core Knowledge Language Arts (CKLA) Listening &amp; Learning domains, Foundational Skills phonics/readers strands, and Pre-K thematic domains across Grade 2 (265 lessons), Grade 1 (274 lessons), Kindergarten (272 lessons), and Pre-K (91 lessons).</li>
+                            <li><strong>31 New Digital Library Reading Pages:</strong> Dedicated, distraction-free reading pages (<code>type: "reading"</code>) decoupled from book catalogs and linked directly from lessons.</li>
+                            <li><strong>Modular Architecture Cleanup:</strong> Migrated remaining unique lessons into modular JSONs and removed the redundant monolithic <code>assets/data/lessons.json</code> file.</li>
+                        </ul>
+                    </div>
+                </li>
                 <li class="footer-vmodal-feature-item">
                     <div class="footer-vmodal-feature-icon" aria-hidden="true" style="background: rgba(16, 185, 129, 0.15); color: #059669;">
                         <i class="fas fa-seedling"></i>

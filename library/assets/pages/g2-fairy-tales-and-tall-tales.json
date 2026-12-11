@@ -1,0 +1,26 @@
+{
+  "slug": "g2-fairy-tales-and-tall-tales",
+  "type": "reading",
+  "title": "Fairy Tales and Tall Tales: Classics and American Legends",
+  "author": "Brothers Grimm, Hans Christian Andersen & American Folklore",
+  "source": "CKLA Grade 2 Listening & Learning Domain 1",
+  "gradeLevel": "Grade 2 ELA (Level D)",
+  "moduleInfo": "Domain 1, Read-Aloud Anchor",
+  "backLessonUrl": "/levels/d.php?lesson=d-ela-ll-d1-l1",
+  "citation": "Core Knowledge Language Arts. Grade 2 Domain 1: Fairy Tales and Tall Tales.",
+  "sections": [
+    {
+      "heading": "Classic Fairy Tales: Lessons in Humility and Kindness",
+      "paragraphs": [
+        "In 'The Fisherman and His Wife,' a poor fisherman catches an enchanted flounder that grants wishes. While the fisherman is content, his wife demands ever greater power\u2014from a cottage to a castle, to becoming queen, and finally trying to command the sun and moon\u2014until the sea turns stormy and they are returned to their humble hut.",
+        "In 'The Emperor's New Clothes,' two clever swindlers pretend to weave a magical suit invisible to anyone foolish or unfit for office. Too proud to admit he sees nothing, the emperor parades through town until an honest child speaks the plain truth."
+      ]
+    },
+    {
+      "heading": "American Tall Tales: Exaggeration and Frontier Grit",
+      "paragraphs": [
+        "Tall tales celebrate larger-than-life heroes through humorous exaggeration. Paul Bunyan, a giant lumberjack with his blue ox Babe, carves out the Great Lakes and Grand Canyon. John Henry, a steel-driving man, races a steam-powered drill through a mountain tunnel with his two hammers, proving human heart and determination."
+      ]
+    }
+  ]
+}

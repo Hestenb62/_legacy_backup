@@ -60,9 +60,13 @@ $themeColor = 'yellow';
 $levelId = 'e';
 $levelTitle = 'Level E';
 $gradeText = '3rd Grade';
-$initialSubject = 'math';
-$initialSubjectName = 'Math';
-$initialSubjectDesc = 'Multiplication, division, fractions as numbers, area, and two-dimensional shapes.';
+$initialSubject = (isset($_GET['subject']) && in_array(strtolower($_GET['subject']), ['math', 'ela', 'science', 'social']))
+    ? strtolower($_GET['subject'])
+    : 'math';
+$initialSubjectName = ($initialSubject === 'ela') ? 'English Language Arts' : 'Math';
+$initialSubjectDesc = ($initialSubject === 'ela')
+    ? 'Close reading, animal & water research, Peter Pan, and evidence-based writing across 6 core modules.'
+    : 'Multiplication, division, fractions as numbers, area, and two-dimensional shapes.';
 
 $modules = [
     [

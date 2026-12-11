@@ -60,9 +60,13 @@ $themeColor = 'sky';
 $levelId = 'c';
 $levelTitle = 'Level C';
 $gradeText = '1st Grade';
-$initialSubject = 'math';
-$initialSubjectName = 'Math';
-$initialSubjectDesc = 'Addition and subtraction within 100, place value concepts, linear measurement, and geometric shapes.';
+$initialSubject = (isset($_GET['subject']) && in_array(strtolower($_GET['subject']), ['math', 'ela', 'science', 'social']))
+    ? strtolower($_GET['subject'])
+    : 'math';
+$initialSubjectName = ($initialSubject === 'ela') ? 'English Language Arts' : 'Math';
+$initialSubjectDesc = ($initialSubject === 'ela')
+    ? 'Fables, world civilizations, science read-alouds, and progressive phonics & fluency readers.'
+    : 'Addition and subtraction within 100, place value concepts, linear measurement, and geometric shapes.';
 
 $modules = [
     [

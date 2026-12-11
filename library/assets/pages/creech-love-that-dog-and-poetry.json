@@ -1,0 +1,30 @@
+{
+  "slug": "creech-love-that-dog-and-poetry",
+  "type": "reading",
+  "title": "Love That Dog & Classic American Poetry Selections",
+  "author": "Sharon Creech, Robert Frost, William Carlos Williams & Walter Dean Myers",
+  "source": "Love That Dog (HarperCollins, 2001) & Selected Poems",
+  "gradeLevel": "Grade 4 ELA (Level F)",
+  "moduleInfo": "Module 1B, Anchor Literary Study",
+  "backLessonUrl": "/levels/f.php?lesson=f-ela-m1b-u1-l1",
+  "citation": "Creech, Sharon. Love That Dog. HarperCollins, 2001.",
+  "sections": [
+    {
+      "heading": "Jack's Journey into Poetry",
+      "epigraph": {
+        "quote": "I don't want to because boys don't write poetry. Girls do.",
+        "attribution": "\u2014Jack, Love That Dog (September 13)"
+      },
+      "paragraphs": [
+        "At the start of the school year, Jack insists he hates poetry. When his teacher, Miss Stretchberry, reads William Carlos Williams's 'The Red Wheelbarrow'\u2014only sixteen words arranged in short, crisp stanzas\u2014Jack is baffled: 'so much depends upon a red wheelbarrow... anybody can write that!'",
+        "Yet as Miss Stretchberry introduces Robert Frost's 'Stopping by Woods on a Snowy Evening,' Valerie Worth's 'dog,' and Walter Dean Myers's rhythmic 'Love That Boy,' Jack discovers that poetry can hold feelings too big for ordinary sentences. Slowly, through sparse, heartfelt free verse, Jack finds the courage to write about his beloved yellow dog, Sky, and transform grief into art."
+      ]
+    },
+    {
+      "heading": "Poetic Elements: Imagery, Meter, and Stanzas",
+      "paragraphs": [
+        "Poets choose every line break, repetition, and sensory image deliberately. In 'The Red Wheelbarrow,' Williams slows the reader down to notice ordinary objects glistening with rainwater. In 'Love That Boy,' Walter Dean Myers uses musical repetition ('Love that boy, like a rabbit loves to run') to celebrate joy and family love."
+      ]
+    }
+  ]
+}

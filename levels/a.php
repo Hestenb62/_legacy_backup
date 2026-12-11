@@ -60,9 +60,13 @@ $themeColor = 'indigo';
 $levelId = 'a';
 $levelTitle = 'Level A';
 $gradeText = 'Pre-K';
-$initialSubject = 'math';
-$initialSubjectName = 'Math';
-$initialSubjectDesc = 'Counting to 20, numeral recognition, shapes, comparison of length and weight, and early addition/subtraction stories.';
+$initialSubject = (isset($_GET['subject']) && in_array(strtolower($_GET['subject']), ['math', 'ela', 'science', 'social']))
+    ? strtolower($_GET['subject'])
+    : 'math';
+$initialSubjectName = ($initialSubject === 'ela') ? 'English Language Arts' : 'Math';
+$initialSubjectDesc = ($initialSubject === 'ela')
+    ? 'Nursery rhymes, classic tales, read-aloud comprehension, and early language domains.'
+    : 'Counting to 20, numeral recognition, shapes, comparison of length and weight, and early addition/subtraction stories.';
 
 $modules = [
     [

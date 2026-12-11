@@ -60,9 +60,13 @@ $themeColor = 'amber';
 $levelId = 'd';
 $levelTitle = 'Level D';
 $gradeText = '2nd Grade';
-$initialSubject = 'math';
-$initialSubjectName = 'Math';
-$initialSubjectDesc = 'Addition and subtraction to 1,000, foundations of multiplication, length measurement, time, and money.';
+$initialSubject = (isset($_GET['subject']) && in_array(strtolower($_GET['subject']), ['math', 'ela', 'science', 'social']))
+    ? strtolower($_GET['subject'])
+    : 'math';
+$initialSubjectName = ($initialSubject === 'ela') ? 'English Language Arts' : 'Math';
+$initialSubjectDesc = ($initialSubject === 'ela')
+    ? 'Fairy tales, Greek myths, U.S. history, nature cycles, and multi-syllable decoding & fluency.'
+    : 'Addition and subtraction to 1,000, foundations of multiplication, length measurement, time, and money.';
 
 $modules = [
     [

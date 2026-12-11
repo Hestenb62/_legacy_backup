@@ -1,0 +1,20 @@
+{
+  "slug": "simple-machines-force-and-work",
+  "type": "reading",
+  "title": "Simple Machines: Force, Effort, and Mechanical Advantage",
+  "author": "Physical Science & Engineering Selections",
+  "source": "Grade 4 ELA Module 3A Core Readings",
+  "gradeLevel": "Grade 4 ELA (Level F)",
+  "moduleInfo": "Module 3A, Anchor Informational Text",
+  "backLessonUrl": "/levels/f.php?lesson=f-ela-m3a-u1-l1",
+  "citation": "EngageNY Grade 4 Module 3A: Simple Machines \u2014 Force, Effort, and Work.",
+  "sections": [
+    {
+      "heading": "How Simple Machines Make Work Easier",
+      "paragraphs": [
+        "In physics, work happens whenever a force moves an object over a distance. Simple machines do not reduce the total amount of work required\u2014instead, they trade force for distance, allowing a smaller effort force applied over a longer distance to lift or move a heavy load.",
+        "Six classic simple machines form the building blocks of almost every mechanical tool: the inclined plane (ramp), wedge, screw, lever, wheel and axle, and pulley. From ancient stone ramps to modern construction cranes and bicycle gears, simple machines multiply human strength and redirect force."
+      ]
+    }
+  ]
+}

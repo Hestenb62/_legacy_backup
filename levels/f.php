@@ -60,9 +60,13 @@ $themeColor = 'green';
 $levelId = 'f';
 $levelTitle = 'Level F';
 $gradeText = '4th Grade';
-$initialSubject = 'math';
-$initialSubjectName = 'Math';
-$initialSubjectDesc = 'Multi-digit multiplication, long division, fraction operations, and angle measurement.';
+$initialSubject = (isset($_GET['subject']) && in_array(strtolower($_GET['subject']), ['math', 'ela', 'science', 'social']))
+    ? strtolower($_GET['subject'])
+    : 'math';
+$initialSubjectName = ($initialSubject === 'ela') ? 'English Language Arts' : 'Math';
+$initialSubjectDesc = ($initialSubject === 'ela')
+    ? 'Poetry, Haudenosaunee culture, Colonial America, animal defenses, American Revolution, and voting rights across 7 modules.'
+    : 'Multi-digit multiplication, long division, fraction operations, and angle measurement.';
 
 $modules = [
     [

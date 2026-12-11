@@ -1,0 +1,2161 @@
+{
+  "module": "f-ela-m1a",
+  "course": "Grade 4 English Language Arts",
+  "grade": "4th Grade",
+  "level": "f",
+  "title": "Module 1A: Oral Tradition, Symbolism, and Building Community \u2014 Haudenosaunee Culture",
+  "description": "Building community by connecting visual imagery, oral tradition, and written texts of Haudenosaunee (Iroquois) culture, paired with Joseph Bruchac's Eagle Song.",
+  "topics": [
+    {
+      "letter": "A",
+      "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy",
+      "unitNumber": 1,
+      "lessons": [
+        {
+          "id": "f-ela-m1a-u1-l1",
+          "code": "F.ELA.M1A.U1.L1",
+          "title": "Lesson 1: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 1,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l1"
+        },
+        {
+          "id": "f-ela-m1a-u1-l2",
+          "code": "F.ELA.M1A.U1.L2",
+          "title": "Lesson 2: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 2,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l2"
+        },
+        {
+          "id": "f-ela-m1a-u1-l3",
+          "code": "F.ELA.M1A.U1.L3",
+          "title": "Lesson 3: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 3,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l3"
+        },
+        {
+          "id": "f-ela-m1a-u1-l4",
+          "code": "F.ELA.M1A.U1.L4",
+          "title": "Lesson 4: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 4,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l4"
+        },
+        {
+          "id": "f-ela-m1a-u1-l5",
+          "code": "F.ELA.M1A.U1.L5",
+          "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy \u2014 Lesson 5",
+          "lessonNumber": 5,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l5"
+        },
+        {
+          "id": "f-ela-m1a-u1-l6",
+          "code": "F.ELA.M1A.U1.L6",
+          "title": "Lesson 6: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 6,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l6"
+        },
+        {
+          "id": "f-ela-m1a-u1-l7",
+          "code": "F.ELA.M1A.U1.L7",
+          "title": "Lesson 7: Determine the theme of a poem. (rl.4.2)",
+          "lessonNumber": 7,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l7"
+        },
+        {
+          "id": "f-ela-m1a-u1-l8",
+          "code": "F.ELA.M1A.U1.L8",
+          "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy \u2014 Lesson 8",
+          "lessonNumber": 8,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l8"
+        },
+        {
+          "id": "f-ela-m1a-u1-l9",
+          "code": "F.ELA.M1A.U1.L9",
+          "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy \u2014 Lesson 9",
+          "lessonNumber": 9,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l9"
+        },
+        {
+          "id": "f-ela-m1a-u1-l10",
+          "code": "F.ELA.M1A.U1.L10",
+          "title": "Lesson 10: Write an informative/explanatory text. (w.4.2)",
+          "lessonNumber": 10,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l10"
+        },
+        {
+          "id": "f-ela-m1a-u1-l11",
+          "code": "F.ELA.M1A.U1.L11",
+          "title": "Lesson 11: Write an informative/explanatory text. (w.4.2)",
+          "lessonNumber": 11,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u1-l11"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Unit 2: Symbolism, Heritage & Community Stories",
+      "unitNumber": 2,
+      "lessons": [
+        {
+          "id": "f-ela-m1a-u2-l1",
+          "code": "F.ELA.M1A.U2.L1",
+          "title": "Lesson 1: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 1,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l1"
+        },
+        {
+          "id": "f-ela-m1a-u2-l2",
+          "code": "F.ELA.M1A.U2.L2",
+          "title": "Lesson 2: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 2,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l2"
+        },
+        {
+          "id": "f-ela-m1a-u2-l3",
+          "code": "F.ELA.M1A.U2.L3",
+          "title": "Lesson 3: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 3,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l3"
+        },
+        {
+          "id": "f-ela-m1a-u2-l4",
+          "code": "F.ELA.M1A.U2.L4",
+          "title": "Lesson 4: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 4,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l4"
+        },
+        {
+          "id": "f-ela-m1a-u2-l5",
+          "code": "F.ELA.M1A.U2.L5",
+          "title": "Lesson 5: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 5,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l5"
+        },
+        {
+          "id": "f-ela-m1a-u2-l6",
+          "code": "F.ELA.M1A.U2.L6",
+          "title": "Unit 2: Symbolism, Heritage & Community Stories \u2014 Lesson 6",
+          "lessonNumber": 6,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l6"
+        },
+        {
+          "id": "f-ela-m1a-u2-l7",
+          "code": "F.ELA.M1A.U2.L7",
+          "title": "Lesson 7: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 7,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l7"
+        },
+        {
+          "id": "f-ela-m1a-u2-l8",
+          "code": "F.ELA.M1A.U2.L8",
+          "title": "Lesson 8: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 8,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l8"
+        },
+        {
+          "id": "f-ela-m1a-u2-l9",
+          "code": "F.ELA.M1A.U2.L9",
+          "title": "Unit 2: Symbolism, Heritage & Community Stories \u2014 Lesson 9",
+          "lessonNumber": 9,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l9"
+        },
+        {
+          "id": "f-ela-m1a-u2-l10",
+          "code": "F.ELA.M1A.U2.L10",
+          "title": "Lesson 10: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 10,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l10"
+        },
+        {
+          "id": "f-ela-m1a-u2-l11",
+          "code": "F.ELA.M1A.U2.L11",
+          "title": "Lesson 11: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 11,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l11"
+        },
+        {
+          "id": "f-ela-m1a-u2-l12",
+          "code": "F.ELA.M1A.U2.L12",
+          "title": "Lesson 12: Explain what a text says using specific details from the text. (ri.4.1)",
+          "lessonNumber": 12,
+          "url": "/levels/f.php?lesson=f-ela-m1a-u2-l12"
+        }
+      ]
+    }
+  ],
+  "lessons": {
+    "f-ela-m1a-u1-l1": {
+      "id": "f-ela-m1a-u1-l1",
+      "code": "F.ELA.M1A.U1.L1",
+      "lessonNumber": 1,
+      "unitNumber": 1,
+      "title": "Lesson 1: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.3",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 1 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can use details and examples from the Thanksgiving Address when explaining what specific passages say or mean.",
+          "A. Introduction to the Haudenosaunee (10 minutes) Share the learning targets: \u201cI can use specific details and examples from the Thanksgiving Address when explaining what specific passages say or mean.\u201d \u201cI can show what I know by contributing to discussions.\u201d Talk with students about the importance of learning targets\u2014to help them know what they are expected to learn and do during a lesson. Help students understand the meaning of \u201cspecific details,\u201d \u201cshowing what they know,\u201d \u201ccontributing,\u201d and \u201cdiscussions.\u201d Tell students that at the end of the lesson they will share how they did moving toward the learning target. Tell students that today they will begin a study about the Haudenosaunee/Iroquois people and some of their traditions. Show students the video \u201cHaudenosaunee or Iroquois?\u201d which explains that most people are familiar with the term \u201cIroquois,\u201d but the people commonly referred to as Iroquois are actually Haudenosaunee (ho-deh-no-SHAW-nee), because it means \u201cpeople of the longhouse.\u201d The Haudenosaunee have lived in what we know as New York State for more than 1,000 years. While they live within the borders of New York State, they are actually their own nation, or confederacy. They have their own language, government, and even passports. This is explained in the video. The purpose of this video is twofold. It will inform students about the proper way of referring to the Haudenosaunee and it will allow students to see modern Native Americans. It is important throughout this module to stress that the Haudenosaunee (and other Native American tribes) are modern, vibrant members of a nation that continues to practice its customs and beliefs. Lead a brief discussion about the video to clarify for students, but explain that many of their questions will be answered as they progress through this module."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 1 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1. Tell students not to worry about words they do not know during this first independent read. If you notice students quickly skimming the text, prompt them to slow down and read carefully and slowly. Ask students a big-picture question about Section 1: \u201cHow do the Haudenosaunee view their relationship with people?",
+            "problem": "1. Tell students not to worry about words they do not know during this first independent read. If you notice students quickly skimming the text, prompt them to slow down and read carefully and slowly. Ask students a big-picture question about Section 1: \u201cHow do the Haudenosaunee view their relationship with people?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Riley: Frieda, could you tell me about the Thanksgiving Address?",
+            "problem": "Riley: Frieda, could you tell me about the Thanksgiving Address?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Riley: So is it a prayer?",
+            "problem": "Riley: So is it a prayer?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Riley: Do you know when it began?",
+            "problem": "Riley: Do you know when it began?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Riley: Is it an oral tradition or was it written down?",
+            "problem": "Riley: Is it an oral tradition or was it written down?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l2": {
+      "id": "f-ela-m1a-u1-l2",
+      "code": "F.ELA.M1A.U1.L2",
+      "lessonNumber": 2,
+      "unitNumber": 1,
+      "title": "Lesson 2: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.3",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 2 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can use details and examples from the Haudenosaunee Thanksgiving Address when explaining what specific passages say or mean. Teacher observation Close Read notes/annotations Anchor chart",
+          "A. Unpack the Learning Targets (5 minutes) Share the learning target: \u201cI can use details and examples from the Haudenosaunee Thanksgiving Address when explaining what specific passages say or mean.\u201d Talk with students about the importance of learning targets\u2014to help them know what they are expected to learn and do during a lesson. Help students understand the meaning of \u201cspecific details,\u201d \u201cshowing what they know,\u201d \u201ccontributing,\u201d and \u201cdiscussions.\u201d Tell students that at the end of the lesson they will share how they did moving toward the learning target. Provide nonlinguistic symbols (e.g., a notebook \u201cfor examples\u201d to assist ELLs and other struggling readers in making connections with vocabulary. These symbols can be used throughout the year. Specifically, they can be used in directions and learning targets. Step-by-step instructions in an anchor chart assist students in completing independent activities."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 2 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. \u201cWhat is this section mostly about?",
+            "problem": "2. \u201cWhat is this section mostly about?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l3": {
+      "id": "f-ela-m1a-u1-l3",
+      "code": "F.ELA.M1A.U1.L3",
+      "lessonNumber": 3,
+      "unitNumber": 1,
+      "title": "Lesson 3: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "SL.4.4"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 3 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can notice new ideas and wonder about how nations are created",
+          "A. Opening: Engaging the Reader: Gallery Walk (10 minutes) Share the learning targets: \u201cI can answer questions using specific details from the text.\u201d \u201cI can show what I know by contributing to discussions.\u201d \u201cI can notice new ideas and wonder about how nations are created.\u201d Help students understand the meaning of \u201cspecific details,\u201d \u201cshowing what they know,\u201d \u201ccontributing,\u201d and \u201cdiscussions.\u201d Tell students that at the end of the lesson they will share how they did moving toward the learning target. Distribute the I Notice/I Wonder note-catcher to each student and project it on a document camera (or make a chart of it on chart paper or on your board). Model Notice and Wonder for students. (\u201cI notice that this flag is purple I wonder what the white markings mean?\u201d) Begin Gallery Walk, and as the students move in groups of three or four, encourage them to ask questions and record ideas on their note-catchers. Ask students to Think-Pair-Share about some of the images. Students may add any new notices or wonders from their partners to their own note-catcher. Each student pair should select one notice or wonder and be prepared to share with the class. Call on several pairs of students to add one notice and several pairs to share one wonder to the projected note\u2013catcher. Explain to students that symbolism is giving special meaning to objects, things, relationships or events. So when they see something like a red heart, what does that symbolize or represent? Ask students if they recognize the flags. Ask, \u201cWhat do they symbolize?\u201d Call on students for responses. Debrief on where and when we see symbols and why they are important. The Haudenosaunee symbols will likely not be as familiar. Inform students that these symbols will begin to be explained in the readings that we do throughout the module, and are sacred symbols to the Haudenosaunee people. If students are familiar with these symbols, encourage them to share their meanings. Modeling provides a clear vision of the expectation for students. Teacher may model by saying: \u201cI notice white squares on the picture,\u201d or \u201cI wonder why the background is purpley-blue.\u201d",
+          "A. Debrief and Exit Ticket (10 minutes) Ask the students if they have met the learning targets \u201cI can contribute to class discussions\u201d and \u201cI can answer questions using specific details from the text.\u201d Students can use the Fist to Five protocol. This self-assessment helps students to rate themselves on a continuum from zero (fist), meaning far from the target, to five (five fingers), having solidly met the target. Call on a few students to provide evidence for the rating they gave themselves. Distribute one index card to each student. Show students the video \u201cWhat is Wampum?\u201d Then ask, \u201cHow does this video enhance your understanding of the Peacemaker?\u201d Students will write their responses on the index cards and hand it in at the end of the class. Review student responses to make sure they can make connections between the video and the text. If necessary, show the video again at the beginning of the next lesson and lead a class discussion on how the text and video connect. Checking in with learning targets helps students self-assess their own learning."
+        ]
+      },
+      "vocabulary": [
+        "10 minutes",
+        "30 minutes",
+        "Homework",
+        "In this lesson",
+        "Cold Call",
+        "and Fist to Five protocols",
+        "Appendix 1",
+        ". In advance",
+        "Onondaga",
+        "Cayuga"
+      ],
+      "problemSet": {
+        "title": "Lesson 3 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the purpose of the Hiawatha Belt?",
+            "problem": "What is the purpose of the Hiawatha Belt?",
+            "solution": "What is the purpose of the Hiawatha Belt?",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l4": {
+      "id": "f-ela-m1a-u1-l4",
+      "code": "F.ELA.M1A.U1.L4",
+      "lessonNumber": 4,
+      "unitNumber": 1,
+      "title": "Lesson 4: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "SL.4.1",
+        "RI.4.7"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 4 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can answer questions using specific details from a text.",
+          "A. Engaging the Reader: Recounting \u201cBirth of the Haudenosaunee\u201d (5 minutes) Share the learning targets: \u201cI can answer questions using specific details from the text.\u201d \u201cI can show what I know by contributing to discussions.\u201d Ask students to tell you what they remember from yesterday about the meanings of contribute, details, and discussion. Ask students to review their work/reading from yesterday and Think-Pair-Share about what happened so far in the Birth of the Haudenosaunee. They should also think about any questions they may have about yesterday\u2019s reading. Ask students to share summaries with the class and answer any questions students may have about the reading so far. This would also be a good time to review the previous lesson\u2019s exit tickets.",
+          "A. Debrief and Exit Ticket (5 minutes) Ask the students if they have met the learning targets \u201cI can contribute to class discussions\u201d and \u201cI can answer questions using specific details from the text.\u201d Students can use Fist to Five, a self-assessment in which students rate themselves on a continuum from zero (fist), meaning far from the target, to five (five fingers), meaning having solidly met the target. Call on a few students to provide evidence for the rating they gave themselves. Exit Ticket- \u201cThe Stone Canoe: The Story of the Peacemaker\u201d Distribute an index card to each student and ask, \u201cHow does the video enhance your understanding of the Peacemaker?\u201d Checking in with learning targets helps students self-assess their own learning."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 4 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "3. Select words from the lesson vocabulary list that you feel would most benefit your students and move through them using the vocabulary Power Point. Model for students how to figure out the meaning of a word in context using an example from today\u2019s reading (recommend \u201cbound\u201d or \u201cbundled\u201d in paragraph 8). Choose a word that is not defined in the Power Point. Inform students that good readers read a complex text more than once in order to understand it more fully. Explain that they read the section titled \u201cJourney of the Peacemaker\u201d in the previous lesson and answered questions about it. Today they will read that section again, but with a different purpose. Today they will be looking for symbolism in the text. Review with students what symbolism is if necessary. Distribute the worksheet \u201cBirth of the Haudenosaunee\u201d: Symbolism and Text-Based Answers to each student. Students should work with the same partner from the previous lesson to answer the questions in the first box. Circulate to provide support. Review responses to these questions whole class: Label the Tree of Peace and the Hiawatha Belt based on what you read in \u201cJourney of the Peacemaker\u201d. (If possible, project an image of the Great Peace Tree and the Hiawatha Belt that you can label using student feedback, or that students can label on a Smartboard.) How does the story explain the symbol of the arrows bound together?",
+            "problem": "3. Select words from the lesson vocabulary list that you feel would most benefit your students and move through them using the vocabulary Power Point. Model for students how to figure out the meaning of a word in context using an example from today\u2019s reading (recommend \u201cbound\u201d or \u201cbundled\u201d in paragraph 8). Choose a word that is not defined in the Power Point. Inform students that good readers read a complex text more than once in order to understand it more fully. Explain that they read the section titled \u201cJourney of the Peacemaker\u201d in the previous lesson and answered questions about it. Today they will read that section again, but with a different purpose. Today they will be looking for symbolism in the text. Review with students what symbolism is if necessary. Distribute the worksheet \u201cBirth of the Haudenosaunee\u201d: Symbolism and Text-Based Answers to each student. Students should work with the same partner from the previous lesson to answer the questions in the first box. Circulate to provide support. Review responses to these questions whole class: Label the Tree of Peace and the Hiawatha Belt based on what you read in \u201cJourney of the Peacemaker\u201d. (If possible, project an image of the Great Peace Tree and the Hiawatha Belt that you can label using student feedback, or that students can label on a Smartboard.) How does the story explain the symbol of the arrows bound together?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "3. As students watch the video, they should look for any connection to the text they just read and the symbols they may have seen in the text and the Gallery Walk. Have students turn and talk with a partner about this prompt: \u201cHow does the video version of the story compare to the written version?",
+            "problem": "3. As students watch the video, they should look for any connection to the text they just read and the symbols they may have seen in the text and the Gallery Walk. Have students turn and talk with a partner about this prompt: \u201cHow does the video version of the story compare to the written version?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Label the Tree of Peace and the Hiawatha Belt based on what you read in Journey of the Peacemaker. How does the story explain the symbol of the arrows bound together? How do the Tree of Peace and the Hiawatha Belt symbolize the Haudenosaunee?",
+            "problem": "Label the Tree of Peace and the Hiawatha Belt based on what you read in Journey of the Peacemaker. How does the story explain the symbol of the arrows bound together? How do the Tree of Peace and the Hiawatha Belt symbolize the Haudenosaunee?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Synthesis: How do the Haudenosaunee continue to live in the ways of the Peacemaker?",
+            "problem": "Synthesis: How do the Haudenosaunee continue to live in the ways of the Peacemaker?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l5": {
+      "id": "f-ela-m1a-u1-l5",
+      "code": "F.ELA.M1A.U1.L5",
+      "lessonNumber": 5,
+      "unitNumber": 1,
+      "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy \u2014 Lesson 5",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RL.4.11",
+        "SL.4.2",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 5 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can make connections between texts, ideas, cultural perspectives, personal events and situations. (RL.4.11)",
+          "I can make connections between texts.",
+          "A. Vocabulary review (25 minutes) Inform students that in a few days they will be creating their own wampum belts that represent an event from their family, school, or community that is important to them. In order to help their thinking, they will start by looking at what is important to the Haudenosaunee people for inspiration. First, talk with students about the learning targets for the day: \u201cI can make connections between texts.\u201d \u201cI can reread to find specific details.\u201d Word association: Inform students that they will be writing about the texts they read in this unit/module and that in order to be able to write about the texts, they need to make sure they have understanding of the difficult vocabulary. See Word Association guidance in Supporting Materials for the procedure. After the five words have been discussed and clarified, split students into pairs or triads. Modified Carousel activity. This vocabulary review uses a similar procedure to the Carousel activity in Appendix 1. Instead of questions to answer, the students will be coming up with sentences for the vocabulary words, similar to the Word Association activity. Select 5-7 vocabulary words from this unit that you would like the students to have an understanding of. Put each of those words on a piece of chart paper and post them around the room. In pairs or triads, students will come up with sentences for each of the words and write them on the chart paper. Follow the basic carousel procedure. After all groups have had a chance with each word, student groups should end up back at their original word. Each group should have the opportunity to read each student-created sentence aloud. Allow time to discuss the sentences and how clearly they convey the meaning of the word. Allow time for students to clarify the definitions of these words in their vocabulary journals."
+        ]
+      },
+      "vocabulary": [
+        "25 minutes",
+        "Work Time Making Connections",
+        "20 minutes",
+        "Sharing Ideas",
+        "10 minutes",
+        "Homework",
+        "A. Vocabulary review",
+        "school"
+      ],
+      "problemSet": {
+        "title": "Lesson 5 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l6": {
+      "id": "f-ela-m1a-u1-l6",
+      "code": "F.ELA.M1A.U1.L6",
+      "lessonNumber": 6,
+      "unitNumber": 1,
+      "title": "Lesson 6: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 6 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can use details and examples from TwoRow Wampum (Guswenta) when explaining what specific passages say or mean. Mid-Unit 1 Assessment: Answering Questions with Evidence from Text Teacher observation Anchor chart"
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 6 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "details, examples, assessment, treaty, wampum, territory, convene, delegation, principle?, covenant, living treaty , intentions, interfere",
+            "problem": "details, examples, assessment, treaty, wampum, territory, convene, delegation, principle?, covenant, living treaty , intentions, interfere",
+            "solution": "Mid-Unit 1 Assessment Close Readers Do These Things anchor chart (begun in Lesson 3) Keeping Track of How it All Fits Together anchor chart (begun in Lesson 2) Two Row Wampum story Document camera Sticky notes Video- \u201cRecording History Through Oral Tradition\u201d: https://www.youtube.com/watch?v=k3WLTYp4lPI Transcript of video- \u201cRecording History Through Oral Tradition\u201d (found in Supplemental Materials)",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "3) Keeping Track of How it All Fits Together anchor chart (begun in Lesson 2) Two Row Wampum story Document camera Sticky notes Video- \u201cRecording History Through Oral Tradition\u201d: https://www.youtube.com/watch?",
+            "problem": "3) Keeping Track of How it All Fits Together anchor chart (begun in Lesson 2) Two Row Wampum story Document camera Sticky notes Video- \u201cRecording History Through Oral Tradition\u201d: https://www.youtube.com/watch?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Point out to students that the Haudenosaunee word for this treaty is Guswenta. Display the text using a document camera or whiteboard. Tell students that they are going to finish reading about the Two Row Wampum treaty and then take some time to think about how the Haudenosaunee create peace. Cold call students to give the gist of the first four paragraphs (from the assessment). Focus on the symbolism of the Two Row Wampum Belt so that students may enter it on their anchor charts. Consider displaying the image of the belt to facilitate student thinking. Read aloud paragraphs 5-8 of Two Row Wampum (Guswenta) as students follow along. Tell students that each pair will be rereading one of the paragraphs to determine gist. Assign student pairs individual paragraphs to closely read. Some paragraphs are more complex than others so be strategic in your assignments. Ask student pairs to whisper read the paragraph, underlining the parts they know or understand. They should also take note of any symbolism evident in the paragraph and be prepared to explain it to the class. Note: paragraph 7 includes a detailed description of the symbolism behind the Two Row Wampum belt. Ask students to come up with a gist statement for their paragraph that they will write on a sticky note. Instruct students to put their sticky notes with their gist statements next to the paragraph they read on the whiteboard. When all student pairs have added their statements, review each one and clarify as necessary. Students should add gist statements on their copies of the text as well. Ask students: \u201cWhat symbolism appeared in your paragraph?",
+            "problem": "2. Point out to students that the Haudenosaunee word for this treaty is Guswenta. Display the text using a document camera or whiteboard. Tell students that they are going to finish reading about the Two Row Wampum treaty and then take some time to think about how the Haudenosaunee create peace. Cold call students to give the gist of the first four paragraphs (from the assessment). Focus on the symbolism of the Two Row Wampum Belt so that students may enter it on their anchor charts. Consider displaying the image of the belt to facilitate student thinking. Read aloud paragraphs 5-8 of Two Row Wampum (Guswenta) as students follow along. Tell students that each pair will be rereading one of the paragraphs to determine gist. Assign student pairs individual paragraphs to closely read. Some paragraphs are more complex than others so be strategic in your assignments. Ask student pairs to whisper read the paragraph, underlining the parts they know or understand. They should also take note of any symbolism evident in the paragraph and be prepared to explain it to the class. Note: paragraph 7 includes a detailed description of the symbolism behind the Two Row Wampum belt. Ask students to come up with a gist statement for their paragraph that they will write on a sticky note. Instruct students to put their sticky notes with their gist statements next to the paragraph they read on the whiteboard. When all student pairs have added their statements, review each one and clarify as necessary. Students should add gist statements on their copies of the text as well. Ask students: \u201cWhat symbolism appeared in your paragraph?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on the passage, what is a vessel? How do you know?",
+            "problem": "Based on the passage, what is a vessel? How do you know?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Carson: Why don\u2019t we write down our history?",
+            "problem": "Carson: Why don\u2019t we write down our history?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l7": {
+      "id": "f-ela-m1a-u1-l7",
+      "code": "F.ELA.M1A.U1.L7",
+      "lessonNumber": 7,
+      "unitNumber": 1,
+      "title": "Lesson 7: Determine the theme of a poem. (rl.4.2)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RL.4.2",
+        "RL.4.5",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 7 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can determine the theme of a poem. (RL.4.2)",
+          "I can plan a symbol for my wampum belt. Keeping Track anchor chart Guiding Questions handout"
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 7 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Opening Engaging the Reader (5 minutes) Work Time Introduction to \u201cA Time To Talk\u201d (10 minutes) Master Read (10 minutes) What Is This Poem About? (20 minutes) Determining the Theme of a Poem (10 minutes) Closing and Assessment Debrief (5 minutes) Homework",
+            "problem": "Opening Engaging the Reader (5 minutes) Work Time Introduction to \u201cA Time To Talk\u201d (10 minutes) Master Read (10 minutes) What Is This Poem About? (20 minutes) Determining the Theme of a Poem (10 minutes) Closing and Assessment Debrief (5 minutes) Homework",
+            "solution": "While this lesson addresses a piece of poetry by a famous poet, the lesson itself is not about teaching poetry. The focus is on how Robert Frost\u2019s \u201cA Time to Talk\u201d connects to the other texts in the unit. There is a brief discussion on the difference between poetry and prose, with a specific focus on visual format, without getting into too much detail. For students who are intimidated by poetry, consider chunking the poem into lines or sentences to ease the deconstruction of the poem. This poem is about communication and connects to the other texts in the unit. Students will be able to refer to this poem when planning their wampum belt symbols.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How many people are there? How do they know each other? How do you know?",
+            "problem": "How many people are there? How do they know each other? How do you know?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What do you think is the message or theme of this poem?",
+            "problem": "What do you think is the message or theme of this poem?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can determine the theme of a poem. (RL.4.2)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can determine the theme of a poem. (RL.4.2)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l8": {
+      "id": "f-ela-m1a-u1-l8",
+      "code": "F.ELA.M1A.U1.L8",
+      "lessonNumber": 8,
+      "unitNumber": 1,
+      "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy \u2014 Lesson 8",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RL.4.11",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 8 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can make connections between narratives and poetry to other texts and ideas. (RL.4.11)",
+          "I can create a wampum belt that relates to a theme we have been studying in class.",
+          "A. Sharing and Debrief (5 minutes) Check in with students regarding the learning target \u201cI can create an artwork in response to themes I have studied in class.\u201d In a go \u2019round fashion, ask each student to share a symbol they have decided to create. Allow students additional time at home to complete the wampum belt. It must be brought in for the next lesson though as students will be starting their explanatory paragraph which is the end of unit assessment. The debrief process solidifies the learning of students and also is a good formative assessment for teachers."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 8 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l9": {
+      "id": "f-ela-m1a-u1-l9",
+      "code": "F.ELA.M1A.U1.L9",
+      "lessonNumber": 9,
+      "unitNumber": 1,
+      "title": "Unit 1: Oral Tradition & Haudenosaunee Confederacy \u2014 Lesson 9",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 9 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can choose evidence from fourth-grade literary or informational texts to support analysis, reflection, and research. (W.4.9)",
+          "I can explain how the symbols on my wampum belt connect to the texts I have read.",
+          "A. Opening: Engaging the Reader (5 minutes) Lead a brief class discussion about the purpose of wampum in the Haudenosaunee culture as well as what the purpose is of the images on the belts. Remind students of the wampum belt they created in the previous lesson. They should have created a belt that connects to an idea in Thanksgiving Address and \u201cBirth of the Haudenosaunee\u201d. Talk with students about the learning targets for the day: \u201cI can explain how the symbols on my wampum belt connect to the texts I have read.\u201d \u201cI can reread to find specific details.\u201d \u201cI can plan a paragraph explaining my wampum belt.\u201d Explain that they will be writing a paragraph about their wampum belt for the end of the unit assessment. Today they will begin the planning for that paragraph. Remind students that in order to write well, they need to have a solid understanding of what they are writing about. They have been studying the ideas of the Haudenosaunee for over a week. As they get ready to write their paragraphs, they will keep going back into their reading, their notes, and their wampum belt in order to keep developing their knowledge and understanding."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 9 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "First symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to A Time to Talk?",
+            "problem": "First symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to A Time to Talk?",
+            "solution": "Second symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to A Time to Talk?)",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "First symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to \u201cBirth of the Haudenosaunee\u201d?",
+            "problem": "First symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to \u201cBirth of the Haudenosaunee\u201d?",
+            "solution": "Second symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to the Thanksgiving Address?)",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can choose evidence from fourth-grade literary or informational texts to support analysis, reflection, and research. (W.4.9)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can choose evidence from fourth-grade literary or informational texts to support analysis, reflection, and research. (W.4.9)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l10": {
+      "id": "f-ela-m1a-u1-l10",
+      "code": "F.ELA.M1A.U1.L10",
+      "lessonNumber": 10,
+      "unitNumber": 1,
+      "title": "Lesson 10: Write an informative/explanatory text. (w.4.2)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 10 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can write an informative/explanatory text. (W.4.2)",
+          "I can plan a paragraph explaining how my wampum belt connects to the texts I have read. Wampum Belt: Four-Square graphic organizer",
+          "B. Modeling: Drafting from Graphic Organizer (10 minutes) Show your nearly completed Four-Square graphic organizer (no conclusion yet) from Lesson 9 on a document camera or on a chart. Say: \u201cI have lots of notes for my paragraph now. I might want to go back and reread some of the texts we have read, or information from my notes. But my graphic organizer is complete, so I think I have enough information to take the next step of starting an actual paragraph. The first thing, of course, is to be sure that I have enough good information. That\u2019s what I thought about yesterday. But my writing also has to be clear. So I need to turn these notes into sentences.\u201d First, write your topic sentence from the center box. Work from the top-left box and talk to students as you combine your notes into one or two sentences. (\u201cIt says one way my belt connects to the poem is that I make time for my friends. Some details I have are: The poet doesn\u2019t shout from where he is \u201cWhat is it?\u201d, and He goes to the wall for a friendly visit. I think after my topic sentence I am going to add: \u201cThe poet doesn\u2019t yell to his friend as if he is being interrupted. Instead, he drops what he is doing and goes to the wall to have a friendly visit. This shows that he always makes time for his friend.\u201d Ask students to Turn and Talk to tell each other the steps from turning the graphic organizer into a written paragraph. Point out that some students may still need to find more details before they are ready to draft a paragraph. Encourage them to revisit the texts they\u2019ve read as needed. It is good if they are realizing \u201cI can\u2019t write a paragraph about something if I don\u2019t actually have enough information.\u201d As students begin to draft, some students might benefit from a paragraph frame that they complete with their own information. Conferring gives students immediate feedback for to how to improve their writing. Critiques simulate the experiences students will have in the workplace and help build a culture of achievement in your classroom."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 10 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "A. Opening: Engaging the Writer (5 minutes) Ask students to form pairs and take turns so each of them reads one of the learning targets: \u201cCan anyone explain these learning targets in their own words?\u201d Focus on ensuring that students know suggestions, critique, and revise.",
+            "problem": "A. Opening: Engaging the Writer (5 minutes) Ask students to form pairs and take turns so each of them reads one of the learning targets: \u201cCan anyone explain these learning targets in their own words?\u201d Focus on ensuring that students know suggestions, critique, and revise.",
+            "solution": "Provide nonlinguistic symbols (e.g., a person with a think bubble above their head for questions) to assist ELLs and other struggling readers in making connections with vocabulary. These symbols can be used throughout the year. Specifically, they can be used in directions and learning targets. All students developing academic language will benefit from direct instruction of academic vocabulary.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can write an informative/explanatory text. (W.4.2)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can write an informative/explanatory text. (W.4.2)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u1-l11": {
+      "id": "f-ela-m1a-u1-l11",
+      "code": "F.ELA.M1A.U1.L11",
+      "lessonNumber": 11,
+      "unitNumber": 1,
+      "title": "Lesson 11: Write an informative/explanatory text. (w.4.2)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "The Peacemaker, Hiawatha Belt, and Thanksgiving Address",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 11 Overview & Learning Targets",
+        "pill": "Unit 1 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can write an informative/explanatory text. (W.4.2)",
+          "I can conclude my paragraph for my wampum belt.",
+          "A. Sharing and Debrief (5 minutes) Check in with students regarding the learning target \u201cI can conclude my paragraph for my wampum belt.\u201d In a go \u2019round fashion, ask each student to read their concluding sentence. Collect students\u2019 paragraphs to formally assess. The debrief process solidifies the learning of students and also is a good formative assessment for teachers."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 11 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "First symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to \u201cBirth of the Haudenosaunee\u201d?",
+            "problem": "First symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to \u201cBirth of the Haudenosaunee\u201d?",
+            "solution": "Second symbol on your wampum belt: Details (Describe the symbol. What does it symbolize? How does it connect to the Thanksgiving Address?)",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can write an informative/explanatory text. (W.4.2)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can write an informative/explanatory text. (W.4.2)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l1": {
+      "id": "f-ela-m1a-u2-l1",
+      "code": "F.ELA.M1A.U2.L1",
+      "lessonNumber": 1,
+      "unitNumber": 2,
+      "title": "Lesson 1: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.7"
+      ],
+      "reading": {
+        "title": "Eagle Song (Identity, Courage, and Mohawk Heritage)",
+        "author": "Joseph Bruchac",
+        "source": "Eagle Song (1997)",
+        "section": "Danny Bigtree's journey between Akwesasne and Brooklyn",
+        "url": "/library/?page=bruchac-eagle-song"
+      },
+      "overview": {
+        "title": "Lesson 1 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Joseph Bruchac",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Eagle Song (Identity, Courage, and Mohawk Heritage), building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can describe text features of informational text that help me understand the main idea.",
+          "A. Engaging the Reader (5 minutes) Discuss with the students how learning about the Iroquois has taught you a lot about oral traditions and how we can work toward a peaceful society. Say: \u201cOur study has made me very interested in learning more about the Iroquois. Do you want to know more?\u201d Ask students to think about what things they have been wondering about or would like to know more about. Note their questions on a new Questions about the Iroquois anchor chart. If necessary, model with some questions of your own, such as: \u201cHow did they use natural resources?\u201d \u201cHow did men, women, and children work and play?\u201d \u201cWhat traditions do the Iroquois have?\u201d Explain to students that they will be reading a new informational text from the book The Iroquois plus other informational texts in order to understand more about the way the Iroquois lived in the past as well as how they live today. Remind the students that the Iroquois are a group that still lives in the Northeast today and they continue to contribute to our society and culture. Invite the class to read the first learning target aloud with you: \u201cI can describe text features of informational text that help me understand the central message.\u201d Invite the students to identify words in the learning target that they don\u2019t know. Prompt students to point out text features, informational text, and perhaps, main idea (which students should know from Unit 1). Discuss with students the meaning of informational text (text in which the author\u2019s goal is to teach the reader something) and main idea (the basic message the author is trying to convey). Tell students that you will all figure out the meaning of text features during the course of the lesson. Visuals can help ELLs and other students comprehend questions and discussions. Chart main points in answers and post all questions asked to students.",
+          "C. Reading and Text-Dependent Questioning (15 minutes) Distribute students\u2019 texts: The Iroquois. Ask students to listen and follow along in their books as you read aloud pages 5 to 8. In the middle of page 6, pause and say to students: \u201cOh! I already found the answer to one of our questions!\u201d Ask students to Think-Pair-Share to answer the question: \u201cHow did the Iroquois people use natural resources?\u201d Cold call on several students to answer. Continue to read aloud until the illustration on page 7. Ask students about the meaning of the word impressed. Informally introduce the strategy of \u201creading on\u201d in order to figure out what a word means. Show students how to confirm or figure out the definition by reading on and noticing that Thomas Jefferson used ideas from the confederacy as the basis for writing parts of the U.S. Constitution. \u201cIf Thomas Jefferson thought the ideas were so good that he wanted to use them, he must have really liked and learned from what the Iroquois did."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 1 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Eagle Song (Identity, Courage, and Mohawk Heritage). Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Eagle Song (Identity, Courage, and Mohawk Heritage)",
+          "url": "/library/?page=bruchac-eagle-song"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "8. In the middle of page 6, pause and say to students: \u201cOh! I already found the answer to one of our questions!\u201d Ask students to Think-Pair-Share to answer the question: \u201cHow did the Iroquois people use natural resources?",
+            "problem": "8. In the middle of page 6, pause and say to students: \u201cOh! I already found the answer to one of our questions!\u201d Ask students to Think-Pair-Share to answer the question: \u201cHow did the Iroquois people use natural resources?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "7. Ask students about the meaning of the word impressed. Informally introduce the strategy of \u201creading on\u201d in order to figure out what a word means. Show students how to confirm or figure out the definition by reading on and noticing that Thomas Jefferson used ideas from the confederacy as the basis for writing parts of the U.S. Constitution. \u201cIf Thomas Jefferson thought the ideas were so good that he wanted to use them, he must have really liked and learned from what the Iroquois did. I can figure out that impressed must mean to really like and learn from something.\u201d Continue to read aloud to the bottom of page 8. Ask students: \u201cWhy does the author say \u2018the people of the longhouse have survived\u2019?",
+            "problem": "7. Ask students about the meaning of the word impressed. Informally introduce the strategy of \u201creading on\u201d in order to figure out what a word means. Show students how to confirm or figure out the definition by reading on and noticing that Thomas Jefferson used ideas from the confederacy as the basis for writing parts of the U.S. Constitution. \u201cIf Thomas Jefferson thought the ideas were so good that he wanted to use them, he must have really liked and learned from what the Iroquois did. I can figure out that impressed must mean to really like and learn from something.\u201d Continue to read aloud to the bottom of page 8. Ask students: \u201cWhy does the author say \u2018the people of the longhouse have survived\u2019?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Keep looking at the Table of Contents. On what page is the Glossary?",
+            "problem": "2. Keep looking at the Table of Contents. On what page is the Glossary?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "4. Keep looking at the photograph on page 4.Read the caption. What information in the caption tells you why the man is wearing this jewelry?",
+            "problem": "4. Keep looking at the photograph on page 4.Read the caption. What information in the caption tells you why the man is wearing this jewelry?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "5. Reread the text on pages 5-7. The text says traders and other non-Iroquois people respected the confederacy. What did they do to show respect?",
+            "problem": "5. Reread the text on pages 5-7. The text says traders and other non-Iroquois people respected the confederacy. What did they do to show respect?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l2": {
+      "id": "f-ela-m1a-u2-l2",
+      "code": "F.ELA.M1A.U2.L2",
+      "lessonNumber": 2,
+      "unitNumber": 2,
+      "title": "Lesson 2: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 2 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify the main idea of a section of informational text.",
+          "A. Engaging the Reader (10 minutes) Remind students that they are reading The Iroquois in order to understand the history of the Iroquois people and how they live now. Look at the list of questions created yesterday and ask students if they have learned the answers to any of them. Review information learned. Introduce the first target: \u201cI can identify the main idea in a section of informational text.\u201d Invite the students to have a brief discussion about the importance of knowing the main idea of text. Consider providing nonlinguistic symbols (e.g., a light bulb for main idea, two hands on a book for shared nonfiction text) to assist ELLs in making connections with vocabulary. These symbols can be used throughout the year. Clarifying academic vocabulary assists all students developing academic language (e.g., identify, support). ELLs can record new terms in personal dictionaries or vocabulary logs that they can refer back to throughout the module.",
+          "C. Read-aloud: Supporting Details of Pages 11\u201312 (15 minutes) Refer to the second learning target: \u201cI can identify details that support the main idea of informational text.\u201d Explain to students that supporting details are pieces of information that tell more about the main idea. Ask students to listen for supporting details as you read pages 11\u201312 again while students follow with their copies. Pause frequently to ask students: \u201cWhat detail do you hear or see about how the Iroquois used their natural world to meet their needs?\u201d Model how to write supporting details as notes (words or phrases) into the graphic organizer. Explain to students that they will tackle the last box (inferences) in the graphic organizer later on, and that for today they should keep this box blank. Consider providing smaller chunks of text (sometimes just a few sentences) for ELLs. Teachers can check in on students\u2019 thinking as they write or speak about their text."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 2 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "14. In this chapter, how does the author describe how the Iroquois lived long ago?",
+            "problem": "14. In this chapter, how does the author describe how the Iroquois lived long ago?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l3": {
+      "id": "f-ela-m1a-u2-l3",
+      "code": "F.ELA.M1A.U2.L3",
+      "lessonNumber": 3,
+      "unitNumber": 2,
+      "title": "Lesson 3: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "Eagle Song (Identity, Courage, and Mohawk Heritage)",
+        "author": "Joseph Bruchac",
+        "source": "Eagle Song (1997)",
+        "section": "Danny Bigtree's journey between Akwesasne and Brooklyn",
+        "url": "/library/?page=bruchac-eagle-song"
+      },
+      "overview": {
+        "title": "Lesson 3 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Joseph Bruchac",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Eagle Song (Identity, Courage, and Mohawk Heritage), building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify the main idea of a section of The Iroquois.",
+          "A. Engaging the Reader (10 minutes) Remind students that they are reading The Iroquois in order to understand the way the Iroquois people lived in the past, but they will also learn about how they live today, which is covered in Chapters 4 & 5. Look back again at the list of questions created in Lesson 1 and ask students if they have learned the answer to any of them. Review information learned. Review the first three learning targets, and ask students to recall the meaning of the terms main idea, supporting details, and notes. Then, introduce the last target: \u201cI can make inferences using specific details from the text.\u201d Explain that today students will become detectives. They will use the information they read to help them draw conclusions or form opinions about what was important to the Iroquois people. This is called making an inference because the answer is not always obvious. As detectives they will need to pay close attention to details as they read in order to help them determine what was most important to the Iroquois during this time. Have students give a quick thumbs-up, -down, or -sideways to indicate how well they understand today\u2019s learning targets. Consider providing nonlinguistic symbols (e.g., a light bulb for main idea, or a magnifying glass for inference) to assist ELLs in making connections with vocabulary. These symbols can be used throughout the year. All students developing academic language will benefit from direct instruction of academic vocabulary. ELLs can record new terms in personal dictionaries or vocabulary logs that they can refer back to throughout the module.",
+          "D. Partner : Supporting Details of Pages 19, 21 (10 minutes) Avoid discussing the sidebar on page 20 so students do not become overly familiar with it prior to the assessment (in Lesson 6). Ask students to reread \u201cBeliefs and Ceremonies,\u201d thinking about details that support their main idea statements. As before, students should record each detail they find in one of the center sections on the graphic organizer. E. Discussing Inferences (15 minutes) Draw students\u2019 attention once again to the fourth learning target: \u201cI can make inferences using specific details from the text.\u201d Remind students that while reading today they acted as \u201cdetectives\u201d by recording details about what they read in order to help them make an inference about what was important to the Iroquois. Explain to them that the 4th box (lower right-hand corner) of the graphic organizer has space for them to write an inference that they make base d on their reading. Briefly discuss inference again with students, making sure they understand that to make an inference they will need to use the text and their notes to figure out something that the author does not specifically tell the reader. If needed, provide some additional examples of inferences to make sure students grasp the concept. Explain to students that The Iroquois book helps readers know what is important to the Iroquois people without ever specifically saying: \u201cThis is what is important to Iroquois people.\u201d The author does not always tell the reader what is important to the Iroquois, but students can use clues and hints from the text to make an inference. Refer back to the Four-Square graphic organizer for the \u201cRoles of Men and Women\u201d section on pages 19 and 21. Ask students to reread the notes on their graphic organizer. Then ask students to Think-Pair-Share: \u201cWhat do we know about the roles of women in early Iroquois society according to the text?\u201d What can we infer (remind them of what an inference is, if needed) about the roles of women in early Iroquois society? Students will then talk with their partner about an inference they have drawn from the reading and then write this in the box on the graphic organizer. After students have had time to discuss their inferences, ask for some students to share out with the class. Note that this inference will be something that is not directly stated in the text. Example: We know that women had an important role since they gave the babies names during the Midwinter Ceremony. Note: Save these graphic organizers, as students will need them again for their paragraph writing in Lessons 5\u20138. For students requiring additional support, you may consider limiting the number of words students underline or consider having students focus on a smaller chunk of text in the shared reading."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 3 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Eagle Song (Identity, Courage, and Mohawk Heritage). Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Eagle Song (Identity, Courage, and Mohawk Heritage)",
+          "url": "/library/?page=bruchac-eagle-song"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "21. Ask students to reread the notes on their graphic organizer. Then ask students to Think-Pair-Share: \u201cWhat do we know about the roles of women in early Iroquois society according to the text?",
+            "problem": "21. Ask students to reread the notes on their graphic organizer. Then ask students to Think-Pair-Share: \u201cWhat do we know about the roles of women in early Iroquois society according to the text?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Ask students to first turn and talk to a neighbor to define main idea, supporting detail, inference, and notes. Then ask them to discuss the following question with a partner: \u201cWhat did we learn about the traditional life of the earliest Iroquois as presented in Chapter 2?",
+            "problem": "2. Ask students to first turn and talk to a neighbor to define main idea, supporting detail, inference, and notes. Then ask them to discuss the following question with a partner: \u201cWhat did we learn about the traditional life of the earliest Iroquois as presented in Chapter 2?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from Eagle Song (Identity, Courage, and Mohawk Heritage).",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from Eagle Song (Identity, Courage, and Mohawk Heritage).",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l4": {
+      "id": "f-ela-m1a-u2-l4",
+      "code": "F.ELA.M1A.U2.L4",
+      "lessonNumber": 4,
+      "unitNumber": 2,
+      "title": "Lesson 4: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 4 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify the main idea of a new excerpt of The Iroquois.",
+          "A. Review of Learning Targets (5 minutes) Review the learning targets with students: \u201cI can identify the main idea of informational text,\u201d \u201cI can identify details that support the main idea of informational text,\u201d \u201cI can document what I learn about a topic by taking notes,\u201d and \u201cI can make inferences using specific details from the text.\u201d Ask students for examples of when they worked toward these learning targets during the previous lesson and homework. Point out that today, they will be practicing the same skills that they have used the past few days, but with less support. Congratulate students on becoming increasingly independent readers. Clarifying academic vocabulary (e.g., identify, support) assists all students developing academic language. ELLs can record new terms in personal dictionaries or vocabulary logs that they can refer back to throughout the module."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 4 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "25. Then ask: \u201cWhat impact did diseases have on the young Iroquois people who did not die?",
+            "problem": "25. Then ask: \u201cWhat impact did diseases have on the young Iroquois people who did not die?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1. Some students may need you to read this section aloud, others may be able to go to partner reading, and still others might be able to read this section independently. Before they begin, define Quahog clam. Ask students to read and complete a Four-Square graphic organizer for this section. Ask the class to Think-Pair-Share to answer the following questions: \u201cWhy did the Iroquois want the wampum belts returned?",
+            "problem": "1. Some students may need you to read this section aloud, others may be able to go to partner reading, and still others might be able to read this section independently. Before they begin, define Quahog clam. Ask students to read and complete a Four-Square graphic organizer for this section. Ask the class to Think-Pair-Share to answer the following questions: \u201cWhy did the Iroquois want the wampum belts returned?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l5": {
+      "id": "f-ela-m1a-u2-l5",
+      "code": "F.ELA.M1A.U2.L5",
+      "lessonNumber": 5,
+      "unitNumber": 2,
+      "title": "Lesson 5: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "Eagle Song (Identity, Courage, and Mohawk Heritage)",
+        "author": "Joseph Bruchac",
+        "source": "Eagle Song (1997)",
+        "section": "Danny Bigtree's journey between Akwesasne and Brooklyn",
+        "url": "/library/?page=bruchac-eagle-song"
+      },
+      "overview": {
+        "title": "Lesson 5 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Joseph Bruchac",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of Eagle Song (Identity, Courage, and Mohawk Heritage), building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify the main idea of informational text.",
+          "A. Review of Learning Targets (5 minutes) Talk with students about all of the hard work they have been doing with their reading and their work with graphic organizers. Review the first three learning targets: \u201cI can identify the main idea of informational text,\u201d \u201cI can identify details that support the main idea of informational text,\u201d and \u201cI can document what I learn about a topic by taking notes.\u201d Ask students to self-assess their progress toward meeting these targets using a Fist-to-Five or Thumb-O-Meter protocol. Clarifying the language of the learning targets helps students approach the task with a clearer understanding of the purpose of the lesson.",
+          "A. Introduction to Paragraph Writing (15 minutes) Ask students to share their graphic organizers from the day before with their reading partner. Ask for a volunteer to talk through their partner\u2019s graphic organizer, verbally describing (in full sentences) the main idea and supporting details. Point out that what the student has just done is to make a paragraph out of the notes on the graphic organizer. Invite the class to read the last two learning targets aloud with you: \u201cI can write clear and complete sentences from my notes,\u201d and \u201cI can write an informative/explanatory paragraph that has a clear topic sentence, a body, and a conclusion.\u201d Invite students to identify words in the learning targets that might be confusing. As students point out words, ask for clarification and annotate the learning target with clarifying words or synonyms. For example: informative/explanatory = for the purpose of telling or explaining paragraph = a group of sentences that have the same main idea topic sentence = the sentence that contains the main idea body = several sentences that contain supporting details and tell more about the main idea conclusion = a sentence that ends the paragraph Reread the learning target using the clarifying words and check for understanding with students. Read aloud pages 26\u201329 of The Iroquois as students follow along in their text. Discuss with students the meaning of political by teaching them polis, the Greek word meaning city. Political has to do with things important in cities or societies. Also ask students to Think-Pair-Share: \u201cWhy would some Iroquois choose to fight for the American or British side during the Revolution?\u201d Ask students to support their ideas with specific details from other sections of the text (e.g., they wanted to continue to trade with one side or another, or that they were angry with one side or another for bringing diseases). Post a sample Four-Square graphic organizer (For Writing) for this section of the text. Ask students to check your thinking. Then post a corresponding paragraph that you have written on chart paper to illustrate turning that section of the reading into notes, then into a paragraph. Point out to students that the graphic organizer is similar to those they created the day before, and the paragraph is very similar to the paragraph narrated by the student volunteer. Read aloud or ask a student to read aloud your sample paragraph. ELL language acquisition is facilitated by interacting with native speakers of English who provide models of language. All students developing academic language will benefit from direct instruction of academic vocabulary. Visuals can help ELLs and other students comprehend questions and discussions. Chart main points in answers and post all questions asked to students."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 5 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from Eagle Song (Identity, Courage, and Mohawk Heritage). Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: Eagle Song (Identity, Courage, and Mohawk Heritage)",
+          "url": "/library/?page=bruchac-eagle-song"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of Eagle Song (Identity, Courage, and Mohawk Heritage), what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of Eagle Song (Identity, Courage, and Mohawk Heritage), what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from Eagle Song (Identity, Courage, and Mohawk Heritage) that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from Eagle Song (Identity, Courage, and Mohawk Heritage) that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from Eagle Song (Identity, Courage, and Mohawk Heritage) to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l6": {
+      "id": "f-ela-m1a-u2-l6",
+      "code": "F.ELA.M1A.U2.L6",
+      "lessonNumber": 6,
+      "unitNumber": 2,
+      "title": "Unit 2: Symbolism, Heritage & Community Stories \u2014 Lesson 6",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 6 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the material. (RI.4.1)",
+          "I can identify the main idea of a new excerpt from The Iroquois.",
+          "A. Review of Learning Targets (5 minutes) Invite students to read the learning targets aloud with you: \u201cI can write an informative/explanatory text that has a clear topic sentence,\u201d and \u201cI can group supporting facts together about a topic in an informative/explanatory text.\u201d Share with students that they will be completing a writing assessment today to determine if they have met those learning targets. Clarifying academic vocabulary (e.g., identify, support) assists all students developing academic language. Clarifying the language of the learning targets helps students approach the task with a clearer understanding of the purpose of the lesson."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 6 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l7": {
+      "id": "f-ela-m1a-u2-l7",
+      "code": "F.ELA.M1A.U2.L7",
+      "lessonNumber": 7,
+      "unitNumber": 2,
+      "title": "Lesson 7: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 7 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify the main idea of an excerpt of The Iroquois."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 7 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Opening Engaging the Reader (5 minutes) Work Time Close Reading of Pages 33\u201342 of The Iroquois (20 minutes) Partners Reread for Specific Details: How Have Things Changed for the Iroquois? (30 minutes) Closing and Assessment Sharing (5 minutes) Homework",
+            "problem": "Opening Engaging the Reader (5 minutes) Work Time Close Reading of Pages 33\u201342 of The Iroquois (20 minutes) Partners Reread for Specific Details: How Have Things Changed for the Iroquois? (30 minutes) Closing and Assessment Sharing (5 minutes) Homework",
+            "solution": "This lesson transitions students to studying the contemporary (modern) Iroquois culture. There are some discrepancies that crop up in these chapters with the videos from the Haudenosaunee. For example, the videos make clear that the \u201cPrayer of Thanksgiving\u201d as it is referred to in the text, is not actually a prayer, but an address of thanks. This is acceptable. This may be an example, you can point out, of information from another video, where the speaker said that the Haudenosaunee themselves are not often the authors of the textbooks about them, so sometimes authors get it wrong.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "5. Tell them they do not need to use all of their sticky notes but that you think there are at least five examples of changes for them to put on the notes. (Possible examples include \u201cthe Iroquois live on reservations,\u201d \u201cthe Iroquois work as steelworkers,\u201d \u201cthe Iroquois do not support themselves by hunting and farming,\u201d \u201cthe Iroquois have their own alternative schools,\u201d \u201cthe Iroquois have their own passports,\u201d and \u201cthe Iroquois fight differently.\u201d) Have students place their sticky notes on the appropriate side of their T-chart. Refer students back to the copyright page and ask students when this book was published. The answer is 2003. Ask students if they know about any other changes that they can remember from the first unit since this book was published. If they don\u2019t get that they should be referred to as Haudenosaunee, ask students \u201cIf the author were to write the book today, how might the title be different?",
+            "problem": "5. Tell them they do not need to use all of their sticky notes but that you think there are at least five examples of changes for them to put on the notes. (Possible examples include \u201cthe Iroquois live on reservations,\u201d \u201cthe Iroquois work as steelworkers,\u201d \u201cthe Iroquois do not support themselves by hunting and farming,\u201d \u201cthe Iroquois have their own alternative schools,\u201d \u201cthe Iroquois have their own passports,\u201d and \u201cthe Iroquois fight differently.\u201d) Have students place their sticky notes on the appropriate side of their T-chart. Refer students back to the copyright page and ask students when this book was published. The answer is 2003. Ask students if they know about any other changes that they can remember from the first unit since this book was published. If they don\u2019t get that they should be referred to as Haudenosaunee, ask students \u201cIf the author were to write the book today, how might the title be different?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How Have Things Changed for The Iroquois?",
+            "problem": "How Have Things Changed for The Iroquois?",
+            "solution": "How Have Things Stayed the Same for The Iroquois?",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How Have Things Stayed the Same for The Iroquois?",
+            "problem": "How Have Things Stayed the Same for The Iroquois?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l8": {
+      "id": "f-ela-m1a-u2-l8",
+      "code": "F.ELA.M1A.U2.L8",
+      "lessonNumber": 8,
+      "unitNumber": 2,
+      "title": "Lesson 8: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 8 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify the main idea of an excerpt of The Iroquois."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 8 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "45) (10 minutes) Ask students to turn to the timeline that starts on page 44 of the book. Ask students: \u201cWhat is the last date on this timeline?",
+            "problem": "45) (10 minutes) Ask students to turn to the timeline that starts on page 44 of the book. Ask students: \u201cWhat is the last date on this timeline?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. What are some of Oren Lyons\u2019 accomplishments?",
+            "problem": "2. What are some of Oren Lyons\u2019 accomplishments?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "3. Using evidence from the text and from the oral tradition excerpts and reading Unit 1, how do Oren Lyons\u2019 accomplishments show that he preserves traditional culture in modern times?",
+            "problem": "3. Using evidence from the text and from the oral tradition excerpts and reading Unit 1, how do Oren Lyons\u2019 accomplishments show that he preserves traditional culture in modern times?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can explain what a text says using specific details from the text. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l9": {
+      "id": "f-ela-m1a-u2-l9",
+      "code": "F.ELA.M1A.U2.L9",
+      "lessonNumber": 9,
+      "unitNumber": 2,
+      "title": "Unit 2: Symbolism, Heritage & Community Stories \u2014 Lesson 9",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "SL.4.4",
+        "RI.4.9"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 9 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can refer to details and examples in a text when explaining what the text says explicitly and when drawing inferences. (RI.4.1)",
+          "I can refer to relevant details in an article about lacrosse."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 9 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "5. How is the sport of lacrosse symbolic for Native Americans?",
+            "problem": "5. How is the sport of lacrosse symbolic for Native Americans?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "36. Each student should work with a partner (teachers may want to pre-select partners, or just have each student turn to the student next to them or at the table) in this section. Ask each student to re-read (they read this section in a previous lesson) the passage about lacrosse on page 36. As they work with a partner, they should discuss the following questions, which should connect the two passages and the idea that lacrosse is a tradition that began many years ago with the Iroquois but continues to be an important part of contemporary Iroquois culture. The questions listed below are included on a separate worksheet in the supporting materials of this lesson, Connecting the Two Passages Worksheet (Partner Work). This will help students as they work through the questions in pairs. What is the main idea in the lacrosse passage on page 36?",
+            "problem": "36. Each student should work with a partner (teachers may want to pre-select partners, or just have each student turn to the student next to them or at the table) in this section. Ask each student to re-read (they read this section in a previous lesson) the passage about lacrosse on page 36. As they work with a partner, they should discuss the following questions, which should connect the two passages and the idea that lacrosse is a tradition that began many years ago with the Iroquois but continues to be an important part of contemporary Iroquois culture. The questions listed below are included on a separate worksheet in the supporting materials of this lesson, Connecting the Two Passages Worksheet (Partner Work). This will help students as they work through the questions in pairs. What is the main idea in the lacrosse passage on page 36?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What is the main idea in the lacrosse passage on page 36?",
+            "problem": "What is the main idea in the lacrosse passage on page 36?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What do we learn about the origin (beginning) of this game?",
+            "problem": "What do we learn about the origin (beginning) of this game?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write Reflection: Synthesize today's learning target ('I can refer to details and examples in a text when explaining what the text says explicitly and when drawing inferences. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "problem": "Quick Write Reflection: Synthesize today's learning target ('I can refer to details and examples in a text when explaining what the text says explicitly and when drawing inferences. (RI.4.1)') using two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l10": {
+      "id": "f-ela-m1a-u2-l10",
+      "code": "F.ELA.M1A.U2.L10",
+      "lessonNumber": 10,
+      "unitNumber": 2,
+      "title": "Lesson 10: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 10 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can write an explanatory paragraph to explain the cultural traditions of the Iroquois."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 10 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "2. Have students read it once to get the flow, then turn and talk about what the paragraph is about. \u201cWhat did you learn about cornhusk dolls from the paragraph?",
+            "problem": "2. Have students read it once to get the flow, then turn and talk about what the paragraph is about. \u201cWhat did you learn about cornhusk dolls from the paragraph?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "1. Ask students to make suggestions: \u201cWhat needs to be improved?",
+            "problem": "1. Ask students to make suggestions: \u201cWhat needs to be improved?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "D Exit Ticket (5 minutes) Hand each of the students an index card. Tell the students to respond to the questions: \u201cWhat does it mean to explain? Why is it so important to explain how the Iroquois have continued cultural traditions?\u201d Collect students\u2019 writing as an informal assessment.",
+            "problem": "D Exit Ticket (5 minutes) Hand each of the students an index card. Tell the students to respond to the questions: \u201cWhat does it mean to explain? Why is it so important to explain how the Iroquois have continued cultural traditions?\u201d Collect students\u2019 writing as an informal assessment.",
+            "solution": "For ELLs, consider providing extra time for tasks and answering questions in class discussions. For students needing additional support, offer a sentence frame or starter.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "The first example to support \u201cWhat is lacrosse and why is it important to the Iroquois?\u201d Details:",
+            "problem": "The first example to support \u201cWhat is lacrosse and why is it important to the Iroquois?\u201d Details:",
+            "solution": "Another example to support \u201cWhat is lacrosse and why is it important to the Iroquois?\u201d Details:",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 5,
+            "number": 5,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "A third example to support \u201cWhat is lacrosse and why is it important to the Iroquois?\u201d Details:",
+            "problem": "A third example to support \u201cWhat is lacrosse and why is it important to the Iroquois?\u201d Details:",
+            "solution": "Conclusion Statement:",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l11": {
+      "id": "f-ela-m1a-u2-l11",
+      "code": "F.ELA.M1A.U2.L11",
+      "lessonNumber": 11,
+      "unitNumber": 2,
+      "title": "Lesson 11: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2",
+        "SL.4.1"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 11 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can identify ways to improve my explanatory paragraph."
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 11 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    },
+    "f-ela-m1a-u2-l12": {
+      "id": "f-ela-m1a-u2-l12",
+      "code": "F.ELA.M1A.U2.L12",
+      "lessonNumber": 12,
+      "unitNumber": 2,
+      "title": "Lesson 12: Explain what a text says using specific details from the text. (ri.4.1)",
+      "subject": "ela",
+      "gradeLevel": "Grade 4",
+      "standards": [
+        "RI.4.1",
+        "RI.4.2"
+      ],
+      "reading": {
+        "title": "The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+        "author": "Haudenosaunee Oral Tradition",
+        "source": "Grade 4 ELA Module 1A Core Readings",
+        "section": "Wampum Belts and Community Agreements",
+        "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+      },
+      "overview": {
+        "title": "Lesson 12 Overview & Learning Targets",
+        "pill": "Unit 2 &bull; Haudenosaunee Oral Tradition",
+        "text": "In this lesson, students engage in close reading and text-dependent analysis of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, building comprehension, vocabulary, and evidence-based writing skills.",
+        "targets": [
+          "I can explain what a text says using specific details from the text. (RI.4.1)",
+          "I can write an informative/explanatory paragraph. (W.4.2) End of Unit 2 Assessment: Graphic organizer and paragraph writing"
+        ]
+      },
+      "vocabulary": [
+        "evidence",
+        "inference",
+        "detail",
+        "perspective",
+        "theme",
+        "summary"
+      ],
+      "problemSet": {
+        "title": "Lesson 12 Problem Set: Text-Dependent Questions & Close Reading",
+        "description": "Complete each question by citing details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address. Answers auto-save to local storage.",
+        "readingLink": {
+          "title": "Read: The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address",
+          "url": "/library/?page=haudenosaunee-confederacy-oral-tradition"
+        },
+        "problems": [
+          {
+            "index": 1,
+            "number": 1,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "problem": "Based on today's reading of The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address, what specific details or examples support the central idea?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 2,
+            "number": 2,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "How do the characters or historical figures respond to challenges in this passage?",
+            "problem": "How do the characters or historical figures respond to challenges in this passage?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 3,
+            "number": 3,
+            "type": "text-dependent",
+            "category": "Close Reading & Text Analysis",
+            "prompt": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "problem": "What key vocabulary word helped you understand the meaning of today's reading?",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          },
+          {
+            "index": 4,
+            "number": 4,
+            "type": "text-dependent",
+            "category": "Quick Write Synthesis",
+            "prompt": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "problem": "Quick Write: Write a short paragraph citing two details from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address that support today's learning target.",
+            "solution": "Exemplary Student Response:\nStudents should cite specific details and examples directly from The Haudenosaunee Confederacy: The Great Law of Peace and Thanksgiving Address to support their explanation and connect evidence back to the question.",
+            "hint": "Reread the passage carefully and underline key details before writing your answer."
+          }
+        ]
+      }
+    }
+  }
+}

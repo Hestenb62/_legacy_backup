@@ -48,16 +48,16 @@ if (! function_exists('assetVersion')) {
 
 // Core Platform Version Definition
 if (! defined('HL_SITE_VERSION')) {
-    define('HL_SITE_VERSION', 'v2.48.0');
+    define('HL_SITE_VERSION', 'v2.49.0');
     }
 if (! defined('HL_SITE_VERSION_DATE')) {
-    define('HL_SITE_VERSION_DATE', 'November 2026');
+    define('HL_SITE_VERSION_DATE', 'December 2026');
     }
 if (! defined('HL_SITE_VERSION_LABEL')) {
-    define('HL_SITE_VERSION_LABEL', 'November 2026 Grade 5 ELA & Upper Elementary Launch Release');
+    define('HL_SITE_VERSION_LABEL', 'December 2026 Complete Pre-K–12 ELA & Modular Registry Release');
     }
 if (! defined('HL_SITE_VERSION_SUMMARY')) {
-    define('HL_SITE_VERSION_SUMMARY', 'Grade 5 ELA (Level G) Complete Across All 6 Modules (224 Lessons), 10 Dedicated Digital Library Reading Pages; Launch of Upper Elementary ELA Band; Platform Lessons Reach 3,236 Total');
+    define('HL_SITE_VERSION_SUMMARY', '100% Pre-K through Grade 12 ELA Complete (2,835 Lessons Across 14 Grades & 122 Digital Library Reading Pages); Grades Pre-K–4 Built; Redundant Monolithic lessons.json Retired');
     }
 ?>
 <!DOCTYPE html>

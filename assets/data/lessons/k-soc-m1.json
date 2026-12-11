@@ -1,0 +1,195 @@
+{
+  "module": "k-soc-m1",
+  "course": "Level K Social Studies & Civics",
+  "grade": "9th Grade",
+  "level": "k",
+  "title": "Module 1: Level K Social Studies & Civics",
+  "description": "Core Level K Social Studies & Civics lessons migrated from legacy registry.",
+  "topics": [],
+  "lessons": {
+    "k-soc-m1-a-1": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m1-a-2": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m1-b-1": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m1-b-2": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m2-a-1": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m2-a-2": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m2-b-1": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    },
+    "k-soc-m2-b-2": {
+      "meta": {
+        "title": "Untitled Lesson",
+        "description": "",
+        "author": "Hesten's Learning Team",
+        "badge": "Lesson",
+        "badgeIcon": "fa-book"
+      },
+      "overview": {
+        "title": "Lesson Overview",
+        "pill": "",
+        "text": "",
+        "outcomes": [],
+        "teacherInsight": "Migration: Please manually extract teacher insight from PHP file."
+      },
+      "content": [
+        {
+          "type": "manual_migration_required",
+          "note": "Interactive content must be migrated to components manually."
+        }
+      ],
+      "vocabulary": []
+    }
+  }
+}

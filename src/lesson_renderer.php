@@ -28,11 +28,10 @@ $rawMod = strtoupper($parts[2] ?? 'M1');
 $rawTopic = strtoupper($parts[3] ?? 'A');
 $rawLesson = $parts[4] ?? '1';
 
-// 2. Load Lesson Data (Tiered: Module JSON -> Individual JSON -> Central lessons.json)
+// 2. Load Lesson Data (Tiered: Module JSON -> Individual JSON)
 $moduleKey = (count($parts) >= 3) ? strtolower($parts[0] . '-' . $parts[1] . '-' . $parts[2]) : '';
 $moduleFile = !empty($moduleKey) ? ABSPATH . 'assets/data/lessons/' . $moduleKey . '.json' : '';
 $individualFile = ABSPATH . 'assets/data/lessons/' . $lessonId . '.json';
-$lessonsFile = ABSPATH . 'assets/data/lessons.json';
 
 // GED Subject & Level Normalization
 if ($rawLevel === 'ged') {
@@ -88,18 +87,6 @@ if (!empty($moduleFile) && file_exists($moduleFile)) {
 
 if (!$lesson && file_exists($individualFile)) {
     $lesson = json_decode(file_get_contents($individualFile), true);
-}
-
-if (!$lesson && file_exists($lessonsFile)) {
-    $lessonsData = json_decode(file_get_contents($lessonsFile), true) ?: ['lessons' => []];
-    if (isset($lessonsData['lessons'][$lessonId])) {
-        $entry = $lessonsData['lessons'][$lessonId];
-        if (!empty($entry['file']) && file_exists(ABSPATH . $entry['file'])) {
-            $lesson = json_decode(file_get_contents(ABSPATH . $entry['file']), true);
-        } else {
-            $lesson = $entry;
-        }
-    }
 }
 
 if ($lesson) {

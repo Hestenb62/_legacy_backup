@@ -60,9 +60,13 @@ $themeColor = 'teal';
 $levelId = 'b';
 $levelTitle = 'Level B';
 $gradeText = 'Kindergarten';
-$initialSubject = 'math';
-$initialSubjectName = 'Math';
-$initialSubjectDesc = 'Numbers to 100, number pairs, addition and subtraction to 10, two- and three-dimensional shapes, and measurement comparison.';
+$initialSubject = (isset($_GET['subject']) && in_array(strtolower($_GET['subject']), ['math', 'ela', 'science', 'social']))
+    ? strtolower($_GET['subject'])
+    : 'math';
+$initialSubjectName = ($initialSubject === 'ela') ? 'English Language Arts' : 'Math';
+$initialSubjectDesc = ($initialSubject === 'ela')
+    ? 'Listening & Learning read-aloud domains and foundational phonics, letter sounds, and early readers.'
+    : 'Numbers to 100, number pairs, addition and subtraction to 10, two- and three-dimensional shapes, and measurement comparison.';
 
 $modules = [
     [

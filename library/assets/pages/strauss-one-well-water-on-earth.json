@@ -1,0 +1,24 @@
+{
+  "slug": "strauss-one-well-water-on-earth",
+  "type": "reading",
+  "title": "One Well: The Story of Water on Earth",
+  "author": "Rochelle Strauss",
+  "source": "One Well: The Story of Water on Earth (Kids Can Press, 2007)",
+  "gradeLevel": "Grade 3 ELA (Level E)",
+  "moduleInfo": "Module 4, Anchor Informational Text",
+  "backLessonUrl": "/levels/e.php?lesson=e-ela-m4-u1-l1",
+  "citation": "Strauss, Rochelle. One Well: The Story of Water on Earth. Kids Can Press, 2007.",
+  "sections": [
+    {
+      "heading": "All Water on Earth Is Connected",
+      "epigraph": {
+        "quote": "Imagine for a moment that all the water on Earth came from just one well.",
+        "attribution": "\u2014Rochelle Strauss, One Well"
+      },
+      "paragraphs": [
+        "Every drop of water on our planet\u2014whether swirling in the Pacific Ocean, frozen in Antarctic glaciers, drifting in summer rainclouds, or flowing from a kitchen faucet\u2014has been cycling through Earth's atmosphere and crust for billions of years. Because all water is part of one shared global well, what happens to water in one place affects living things everywhere.",
+        "Although roughly 70 percent of Earth's surface is covered in water, less than one percent is accessible liquid freshwater in rivers, lakes, and underground aquifers. Protecting that precious fraction from pollution, waste, and unequal access requires thoughtful stewardship by every person on Earth."
+      ]
+    }
+  ]
+}
