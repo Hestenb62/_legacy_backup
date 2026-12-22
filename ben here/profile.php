@@ -138,6 +138,7 @@ if (!headers_sent()) {
           <div class="btn-group">
             <button type="button" class="btn btn-primary" id="btn-room-connect">Connect via Room Code</button>
             <button type="button" class="btn btn-danger" id="btn-disconnect" disabled>Disconnect</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-forget-p2p">Forget Saved Codes</button>
           </div>
         </div>
 
@@ -281,16 +282,52 @@ if (!headers_sent()) {
       const panelRoom = document.getElementById('panel-room');
       const panelManual = document.getElementById('panel-manual');
 
-      function switchTab(mode) {
+      function switchTab(mode, persist = true) {
         const isRoom = mode === 'room';
         tabRoom.setAttribute('aria-selected', isRoom ? 'true' : 'false');
         tabManual.setAttribute('aria-selected', isRoom ? 'false' : 'true');
         panelRoom.hidden = !isRoom;
         panelManual.hidden = isRoom;
+        if (persist) {
+          BenHere.saveP2PState('student', { mode });
+        }
       }
 
       tabRoom.addEventListener('click', () => switchTab('room'));
       tabManual.addEventListener('click', () => switchTab('manual'));
+
+      // Restore saved P2P state from localStorage
+      const savedP2P = BenHere.getP2PState('student');
+      document.getElementById('room-code-input').value = savedP2P.roomCode || 'BEN123';
+      document.getElementById('offer-output').value = savedP2P.offerCode || '';
+      document.getElementById('answer-input').value = savedP2P.answerCode || '';
+      if (savedP2P.shareOptions) {
+        document.getElementById('share-profile').checked = savedP2P.shareOptions.includeProfile !== false;
+        document.getElementById('share-scores').checked = savedP2P.shareOptions.includeScores !== false;
+        document.getElementById('share-mastery').checked = savedP2P.shareOptions.includeMastery !== false;
+        document.getElementById('share-accommodations').checked = savedP2P.shareOptions.includeAccommodations !== false;
+      }
+      if (savedP2P.mode === 'manual') {
+        switchTab('manual', false);
+      }
+
+      function persistShareOptions() {
+        BenHere.saveP2PState('student', { shareOptions: getShareOptions() });
+      }
+      ['share-profile', 'share-scores', 'share-mastery', 'share-accommodations'].forEach((id) => {
+        document.getElementById(id).addEventListener('change', () => {
+          persistShareOptions();
+          pushProgressIfConnected();
+        });
+      });
+
+      document.getElementById('room-code-input').addEventListener('input', (e) => {
+        BenHere.saveP2PState('student', { roomCode: e.target.value.trim().toUpperCase() });
+      });
+
+      document.getElementById('answer-input').addEventListener('input', (e) => {
+        BenHere.saveP2PState('student', { answerCode: e.target.value });
+      });
 
       function getShareOptions() {
         return {
@@ -325,6 +362,7 @@ if (!headers_sent()) {
         },
         onLocalCode: (code) => {
           document.getElementById('offer-output').value = code;
+          BenHere.saveP2PState('student', { offerCode: code });
         },
         onMessage: (msg) => {
           if (msg && msg.type === 'hl-teacher-feedback-v1') {
@@ -341,20 +379,38 @@ if (!headers_sent()) {
         if (peer.state !== 'connected') return;
         const packet = BenHere.buildSharePacket(getShareOptions());
         if (peer.send(packet)) {
+          BenHere.saveP2PState('student', { lastSyncedAt: new Date().toISOString() });
           addLog(`Sent progress update (${packet.profile.firstName}, ${Object.keys(packet.mastery).length} standards).`);
         }
       }
 
       document.getElementById('btn-room-connect').addEventListener('click', () => {
-        const code = document.getElementById('room-code-input').value;
+        const code = document.getElementById('room-code-input').value.trim().toUpperCase();
+        BenHere.saveP2PState('student', { roomCode: code, autoReconnect: true, mode: 'room' });
         peer.joinRoom(code);
-        addLog(`Waiting in room ${code.toUpperCase()} for Teacher/Parent...`);
+        addLog(`Waiting in room ${code} for Teacher/Parent (auto-reconnect enabled)...`);
       });
 
       document.getElementById('btn-disconnect').addEventListener('click', () => {
+        BenHere.saveP2PState('student', { autoReconnect: false });
         peer.disconnect();
-        addLog('P2P session disconnected.');
+        addLog('P2P session disconnected (auto-reconnect paused).');
       });
+
+      document.getElementById('btn-forget-p2p').addEventListener('click', () => {
+        peer.disconnect();
+        BenHere.clearP2PState('student');
+        document.getElementById('room-code-input').value = 'BEN123';
+        document.getElementById('offer-output').value = '';
+        document.getElementById('answer-input').value = '';
+        addLog('Saved P2P codes cleared.');
+      });
+
+      // Auto-reconnect on reload if previously connected via Room Code
+      if (savedP2P.autoReconnect && savedP2P.roomCode) {
+        peer.joinRoom(savedP2P.roomCode);
+        addLog(`Auto-reconnecting to room ${savedP2P.roomCode}...`);
+      }
 
       document.getElementById('btn-push-now').addEventListener('click', pushProgressIfConnected);
 

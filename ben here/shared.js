@@ -15,7 +15,10 @@
     ROSTER: 'hesten_teacher_roster',
     A11Y: 'hl_accessibility_settings',
     TEST_HISTORY: 'ben_here_test_history',
-    PILOT_ID: 'ben_here_student_id'
+    PILOT_ID: 'ben_here_student_id',
+    P2P_STUDENT_STATE: 'ben_here_p2p_student_state',
+    P2P_TEACHER_STATE: 'ben_here_p2p_teacher_state',
+    LAST_STUDENT_PACKET: 'ben_here_last_student_packet'
   };
 
   const ACCOMMODATION_CATALOG = [
@@ -488,6 +491,41 @@
     }
   }
 
+  function getP2PState(role) {
+    const key = role === 'teacher' ? KEYS.P2P_TEACHER_STATE : KEYS.P2P_STUDENT_STATE;
+    const defaults = {
+      roomCode: 'BEN123',
+      mode: 'room',
+      autoReconnect: false,
+      offerCode: '',
+      answerCode: '',
+      viewerRole: 'Teacher',
+      shareOptions: {
+        includeProfile: true,
+        includeScores: true,
+        includeMastery: true,
+        includeAccommodations: true
+      },
+      lastSyncedAt: null
+    };
+    return Object.assign({}, defaults, readJSON(key, {}));
+  }
+
+  function saveP2PState(role, partial) {
+    const key = role === 'teacher' ? KEYS.P2P_TEACHER_STATE : KEYS.P2P_STUDENT_STATE;
+    const next = Object.assign({}, getP2PState(role), partial);
+    writeJSON(key, next);
+    return next;
+  }
+
+  function clearP2PState(role) {
+    const key = role === 'teacher' ? KEYS.P2P_TEACHER_STATE : KEYS.P2P_STUDENT_STATE;
+    localStorage.removeItem(key);
+    if (role === 'teacher') {
+      localStorage.removeItem(KEYS.LAST_STUDENT_PACKET);
+    }
+  }
+
   function escapeHTML(str) {
     return String(str)
       .replace(/&/g, '&amp;')
@@ -516,6 +554,9 @@
     getRoster,
     upsertRosterStudent,
     buildSharePacket,
+    getP2PState,
+    saveP2PState,
+    clearP2PState,
     getA11ySettings,
     applyA11ySettings,
     speakText,

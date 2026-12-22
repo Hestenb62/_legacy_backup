@@ -204,6 +204,22 @@ if (!headers_sent()) {
       let timerHandle = null;
       let secondsElapsed = 0;
 
+      // Auto-reconnect P2P in background if student previously connected via Room Code
+      const savedP2P = BenHere.getP2PState('student');
+      let bgPeer = null;
+      if (savedP2P.autoReconnect && savedP2P.roomCode) {
+        bgPeer = new BenHere.P2PPeer({
+          role: 'student',
+          onMessage: (msg) => {
+            if (msg && msg.type === 'hl-teacher-feedback-v1' && Array.isArray(msg.accommodations)) {
+              BenHere.saveAccommodations(msg.accommodations);
+              refreshHeaderStatus();
+            }
+          }
+        });
+        bgPeer.joinRoom(savedP2P.roomCode);
+      }
+
       const setupPanel = document.getElementById('setup-panel');
       const quizPanel = document.getElementById('quiz-panel');
       const resultsPanel = document.getElementById('results-panel');
@@ -378,6 +394,11 @@ if (!headers_sent()) {
         });
 
         refreshHeaderStatus();
+
+        if (bgPeer && bgPeer.state === 'connected') {
+          const packet = BenHere.buildSharePacket(savedP2P.shareOptions || {});
+          bgPeer.send(packet);
+        }
 
         document.getElementById('results-summary').innerHTML = `
           <div>

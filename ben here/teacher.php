@@ -61,6 +61,7 @@ if (!headers_sent()) {
           <div class="btn-group">
             <button type="button" class="btn btn-primary" id="t-btn-connect">Connect via Room Code</button>
             <button type="button" class="btn btn-danger" id="t-btn-disconnect" disabled>Disconnect</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="t-btn-forget">Forget Saved Codes</button>
           </div>
         </div>
 
@@ -170,16 +171,40 @@ if (!headers_sent()) {
       const panelRoom = document.getElementById('t-panel-room');
       const panelManual = document.getElementById('t-panel-manual');
 
-      function switchTab(mode) {
+      function switchTab(mode, persist = true) {
         const isRoom = mode === 'room';
         tabRoom.setAttribute('aria-selected', isRoom ? 'true' : 'false');
         tabManual.setAttribute('aria-selected', isRoom ? 'false' : 'true');
         panelRoom.hidden = !isRoom;
         panelManual.hidden = isRoom;
+        if (persist) {
+          BenHere.saveP2PState('teacher', { mode });
+        }
       }
 
       tabRoom.addEventListener('click', () => switchTab('room'));
       tabManual.addEventListener('click', () => switchTab('manual'));
+
+      const savedTeacherP2P = BenHere.getP2PState('teacher');
+      document.getElementById('t-room-code').value = savedTeacherP2P.roomCode || 'BEN123';
+      document.getElementById('t-offer-input').value = savedTeacherP2P.offerCode || '';
+      document.getElementById('t-answer-output').value = savedTeacherP2P.answerCode || '';
+      document.getElementById('viewer-role-select').value = savedTeacherP2P.viewerRole || 'Teacher';
+      if (savedTeacherP2P.mode === 'manual') {
+        switchTab('manual', false);
+      }
+
+      document.getElementById('t-room-code').addEventListener('input', (e) => {
+        BenHere.saveP2PState('teacher', { roomCode: e.target.value.trim().toUpperCase() });
+      });
+
+      document.getElementById('t-offer-input').addEventListener('input', (e) => {
+        BenHere.saveP2PState('teacher', { offerCode: e.target.value });
+      });
+
+      document.getElementById('viewer-role-select').addEventListener('change', (e) => {
+        BenHere.saveP2PState('teacher', { viewerRole: e.target.value });
+      });
 
       function renderDossier(packet) {
         currentPacket = packet;
@@ -302,25 +327,52 @@ if (!headers_sent()) {
         },
         onLocalCode: (code) => {
           document.getElementById('t-answer-output').value = code;
+          BenHere.saveP2PState('teacher', { answerCode: code });
         },
         onMessage: (msg) => {
           if (msg && msg.type === 'hl-student-progress-v1') {
+            BenHere.writeJSON(BenHere.KEYS.LAST_STUDENT_PACKET, msg);
             renderDossier(msg);
             addLog(`Received live progress from ${msg.profile ? msg.profile.firstName : 'Student'}.`);
           }
         }
       });
 
+      // Restore last received student dossier if present in localStorage
+      const lastPacket = BenHere.readJSON(BenHere.KEYS.LAST_STUDENT_PACKET, null);
+      if (lastPacket) {
+        renderDossier(lastPacket);
+      }
+
       document.getElementById('t-btn-connect').addEventListener('click', () => {
-        const code = document.getElementById('t-room-code').value;
+        const code = document.getElementById('t-room-code').value.trim().toUpperCase();
+        BenHere.saveP2PState('teacher', { roomCode: code, autoReconnect: true, mode: 'room' });
         peer.joinRoom(code);
-        addLog(`Listening in room ${code.toUpperCase()}...`);
+        addLog(`Listening in room ${code} (auto-reconnect enabled)...`);
       });
 
       document.getElementById('t-btn-disconnect').addEventListener('click', () => {
+        BenHere.saveP2PState('teacher', { autoReconnect: false });
         peer.disconnect();
-        addLog('Disconnected.');
+        addLog('Disconnected (auto-reconnect paused).');
       });
+
+      document.getElementById('t-btn-forget').addEventListener('click', () => {
+        peer.disconnect();
+        BenHere.clearP2PState('teacher');
+        document.getElementById('t-room-code').value = 'BEN123';
+        document.getElementById('t-offer-input').value = '';
+        document.getElementById('t-answer-output').value = '';
+        document.getElementById('active-student-empty').hidden = false;
+        document.getElementById('active-student-view').hidden = true;
+        currentPacket = null;
+        addLog('Saved P2P codes and cached dossier cleared.');
+      });
+
+      if (savedTeacherP2P.autoReconnect && savedTeacherP2P.roomCode) {
+        peer.joinRoom(savedTeacherP2P.roomCode);
+        addLog(`Auto-reconnecting to room ${savedTeacherP2P.roomCode}...`);
+      }
 
       document.getElementById('t-btn-accept-offer').addEventListener('click', async () => {
         const offer = document.getElementById('t-offer-input').value;
