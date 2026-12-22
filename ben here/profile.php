@@ -296,11 +296,10 @@ if (!headers_sent()) {
       tabRoom.addEventListener('click', () => switchTab('room'));
       tabManual.addEventListener('click', () => switchTab('manual'));
 
-      // Restore saved P2P state from localStorage
+      // Restore saved P2P state from localStorage (Room Code, mode, share options)
+      // Note: SDP Offer/Answer codes are single-use per browser session and cannot survive reload.
       const savedP2P = BenHere.getP2PState('student');
       document.getElementById('room-code-input').value = savedP2P.roomCode || 'BEN123';
-      document.getElementById('offer-output').value = savedP2P.offerCode || '';
-      document.getElementById('answer-input').value = savedP2P.answerCode || '';
       if (savedP2P.shareOptions) {
         document.getElementById('share-profile').checked = savedP2P.shareOptions.includeProfile !== false;
         document.getElementById('share-scores').checked = savedP2P.shareOptions.includeScores !== false;
@@ -323,10 +322,6 @@ if (!headers_sent()) {
 
       document.getElementById('room-code-input').addEventListener('input', (e) => {
         BenHere.saveP2PState('student', { roomCode: e.target.value.trim().toUpperCase() });
-      });
-
-      document.getElementById('answer-input').addEventListener('input', (e) => {
-        BenHere.saveP2PState('student', { answerCode: e.target.value });
       });
 
       function getShareOptions() {
@@ -415,24 +410,44 @@ if (!headers_sent()) {
       document.getElementById('btn-push-now').addEventListener('click', pushProgressIfConnected);
 
       document.getElementById('btn-create-offer').addEventListener('click', async () => {
-        await peer.startAsStudentOffer(false);
-        addLog('Offer Code generated. Copy and send it to the Teacher/Parent.');
+        const btn = document.getElementById('btn-create-offer');
+        btn.disabled = true;
+        btn.textContent = 'Generating Offer...';
+        try {
+          BenHere.saveP2PState('student', { autoReconnect: false, mode: 'manual' });
+          await peer.startAsStudentOffer(false);
+          addLog('Offer Code generated. Copy and send it to the Teacher/Parent.');
+        } catch (err) {
+          addLog('Failed to generate Offer Code: ' + err.message);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '1. Generate Share Offer Code';
+        }
       });
 
       document.getElementById('btn-copy-offer').addEventListener('click', async () => {
-        const txt = document.getElementById('offer-output').value;
-        if (!txt) return;
-        await navigator.clipboard.writeText(txt);
+        const el = document.getElementById('offer-output');
+        if (!el.value) return;
+        try {
+          await navigator.clipboard.writeText(el.value);
+        } catch {
+          el.select();
+          document.execCommand('copy');
+        }
         addLog('Offer Code copied to clipboard.');
       });
 
       document.getElementById('btn-accept-answer').addEventListener('click', async () => {
         const ans = document.getElementById('answer-input').value;
-        if (!ans.trim()) return;
+        if (!ans.trim()) {
+          addLog('Please paste the Answer Code from the Teacher/Parent first.');
+          return;
+        }
         try {
           await peer.acceptAnswerCode(ans);
+          addLog('Answer Code accepted. Completing P2P connection...');
         } catch (err) {
-          addLog('Invalid Answer Code: ' + err.message);
+          addLog('Could not accept Answer Code: ' + err.message + ' (Click "1. Generate Share Offer Code" first if you reloaded the page.)');
         }
       });
     })();

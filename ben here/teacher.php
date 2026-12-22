@@ -187,8 +187,6 @@ if (!headers_sent()) {
 
       const savedTeacherP2P = BenHere.getP2PState('teacher');
       document.getElementById('t-room-code').value = savedTeacherP2P.roomCode || 'BEN123';
-      document.getElementById('t-offer-input').value = savedTeacherP2P.offerCode || '';
-      document.getElementById('t-answer-output').value = savedTeacherP2P.answerCode || '';
       document.getElementById('viewer-role-select').value = savedTeacherP2P.viewerRole || 'Teacher';
       if (savedTeacherP2P.mode === 'manual') {
         switchTab('manual', false);
@@ -196,10 +194,6 @@ if (!headers_sent()) {
 
       document.getElementById('t-room-code').addEventListener('input', (e) => {
         BenHere.saveP2PState('teacher', { roomCode: e.target.value.trim().toUpperCase() });
-      });
-
-      document.getElementById('t-offer-input').addEventListener('input', (e) => {
-        BenHere.saveP2PState('teacher', { offerCode: e.target.value });
       });
 
       document.getElementById('viewer-role-select').addEventListener('change', (e) => {
@@ -376,19 +370,34 @@ if (!headers_sent()) {
 
       document.getElementById('t-btn-accept-offer').addEventListener('click', async () => {
         const offer = document.getElementById('t-offer-input').value;
-        if (!offer.trim()) return;
+        if (!offer.trim()) {
+          addLog('Please paste a Student Offer Code first.');
+          return;
+        }
+        const btn = document.getElementById('t-btn-accept-offer');
+        btn.disabled = true;
+        btn.textContent = 'Generating Answer...';
         try {
+          BenHere.saveP2PState('teacher', { autoReconnect: false, mode: 'manual' });
           await peer.acceptOfferCode(offer, false);
           addLog('Answer Code generated. Copy and send it back to the student.');
         } catch (err) {
           addLog('Invalid Offer Code: ' + err.message);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '2. Accept & Generate Answer Code';
         }
       });
 
       document.getElementById('t-btn-copy-answer').addEventListener('click', async () => {
-        const txt = document.getElementById('t-answer-output').value;
-        if (!txt) return;
-        await navigator.clipboard.writeText(txt);
+        const el = document.getElementById('t-answer-output');
+        if (!el.value) return;
+        try {
+          await navigator.clipboard.writeText(el.value);
+        } catch {
+          el.select();
+          document.execCommand('copy');
+        }
         addLog('Answer Code copied to clipboard.');
       });
 

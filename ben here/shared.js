@@ -355,21 +355,37 @@
       };
     }
 
-    waitForIceComplete(timeoutMs = 2500) {
+    waitForIceComplete(timeoutMs = 900) {
       return new Promise((resolve) => {
         if (!this.pc || this.pc.iceGatheringState === 'complete') {
           resolve();
           return;
         }
-        const timer = setTimeout(resolve, timeoutMs);
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          if (this.pc) {
+            this.pc.removeEventListener('icegatheringstatechange', onState);
+            this.pc.removeEventListener('icecandidate', onCandidate);
+          }
+          resolve();
+        };
+        const timer = setTimeout(finish, timeoutMs);
         const onState = () => {
           if (!this.pc || this.pc.iceGatheringState === 'complete') {
-            clearTimeout(timer);
-            if (this.pc) this.pc.removeEventListener('icegatheringstatechange', onState);
-            resolve();
+            finish();
+          }
+        };
+        const onCandidate = (ev) => {
+          // Once we have a host/srflx candidate or gathering finishes (null), resolve quickly
+          if (!ev.candidate) {
+            finish();
           }
         };
         this.pc.addEventListener('icegatheringstatechange', onState);
+        this.pc.addEventListener('icecandidate', onCandidate);
       });
     }
 
@@ -423,6 +439,9 @@
 
     // Mode B: Manual Offer / Answer SDP for cross-device / cross-browser WebRTC
     async startAsStudentOffer(broadcast = false) {
+      if (!broadcast) {
+        this.leaveRoom();
+      }
       this.createPeerConnection();
       const dc = this.pc.createDataChannel('hl-progress-sync', { ordered: true });
       this.attachDataChannel(dc);
@@ -441,6 +460,9 @@
     }
 
     async acceptOfferCode(offerCode, broadcast = false) {
+      if (!broadcast) {
+        this.leaveRoom();
+      }
       this.createPeerConnection();
       this.setState('connecting', 'Processing Offer...');
       const desc = this.decodeSDP(offerCode);
